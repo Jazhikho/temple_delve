@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="PlayerKnowledge" format=3 uid="uid://b0knowledge01"]
+
+[ext_resource type="Script" uid="uid://d2sb4agau2mdh" path="res://Scripts/Player/PlayerKnowledge.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+Guesses = {}
+Found = Array[String]([])

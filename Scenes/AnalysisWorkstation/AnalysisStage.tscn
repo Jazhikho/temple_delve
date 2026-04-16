@@ -1,0 +1,58 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://Scripts/AnalysisWorkstation/AnalysisStage.cs" id="script_analysis_stage"]
+[ext_resource type="PackedScene" path="res://Scenes/AnalysisWorkstation/ObjectViewer3D.tscn" id="scene_object_viewer"]
+[ext_resource type="PackedScene" path="res://Scenes/AnalysisWorkstation/ScanTagPanel.tscn" id="scene_scan_tag_panel"]
+
+[node name="AnalysisStage" type="PanelContainer"]
+custom_minimum_size = Vector2(320, 0)
+script = ExtResource("script_analysis_stage")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="Header" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="StageLabel" type="Label" parent="VBox/Header"]
+layout_mode = 2
+text = "A"
+theme_override_font_sizes/font_size = 18
+
+[node name="ActiveIndicatorLabel" type="Label" parent="VBox/Header"]
+layout_mode = 2
+text = "● ACTIVE"
+modulate = Color(0.4, 0.85, 0.4, 1)
+
+[node name="HeaderSpacer" type="Control" parent="VBox/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ResetViewButton" type="Button" parent="VBox/Header"]
+layout_mode = 2
+text = "Reset View"
+
+[node name="ClearButton" type="Button" parent="VBox/Header"]
+layout_mode = 2
+text = "Clear"
+disabled = true
+
+[node name="ObjectViewer3D" parent="VBox" instance=ExtResource("scene_object_viewer")]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="DetailsNameLabel" type="Label" parent="VBox"]
+layout_mode = 2
+text = "Nothing loaded"
+theme_override_font_sizes/font_size = 16
+
+[node name="DetailsDescriptionLabel" type="Label" parent="VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 60)
+text = "Click this panel, then pick a source from the list."
+autowrap_mode = 3
+
+[node name="ScanTagPanel" parent="VBox" instance=ExtResource("scene_scan_tag_panel")]
+layout_mode = 2

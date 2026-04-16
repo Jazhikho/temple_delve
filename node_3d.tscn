@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://dq5ruuxas88yi"]
+
+[ext_resource type="PackedScene" uid="uid://deipg3jl6wiao" path="res://Assets/bookshelf1/7footBookshelf.glb" id="1_r3fl7"]
+[ext_resource type="PackedScene" uid="uid://b68xao68ixfgn" path="res://Assets/table1/table1.glb" id="2_jka67"]
+[ext_resource type="PackedScene" uid="uid://l0kl752k3h3w" path="res://Assets/openbook1/openbook.glb" id="3_i5arm"]
+[ext_resource type="PackedScene" uid="uid://ccq815uqtyckt" path="res://Assets/book1/book1.glb" id="4_wc5p8"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jsk3o"]
+albedo_color = Color(0.2520276, 0.25202766, 0.25202763, 1)
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_4arys"]
+material = SubResource("StandardMaterial3D_jsk3o")
+
+[node name="Node3D" type="Node3D" unique_id=212789987]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=2136353876]
+transform = Transform3D(5.9421234, 0, 0, 0, 1, 0, 0, 0, 5.9421234, 0, 0, 0)
+mesh = SubResource("PlaneMesh_4arys")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1367516362]
+transform = Transform3D(1, 0, 0, 0, 0.4999244, 0.866069, 0, -0.866069, 0.4999244, 0, 2.6990263, 2.7248807)
+shadow_enabled = true
+
+[node name="7footBookshelf" parent="." unique_id=1309497644 instance=ExtResource("1_r3fl7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.39731228, 1.1978343, -0.70525265)
+
+[node name="table1" parent="." unique_id=855040912 instance=ExtResource("2_jka67")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4264772, 0, 0.6868162)
+
+[node name="openbook" parent="." unique_id=367955073 instance=ExtResource("3_i5arm")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3935371, 0.73017836, 0.94800365)
+
+[node name="book1" parent="." unique_id=781828308 instance=ExtResource("4_wc5p8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12210954, 0.72652626, 0.8013599)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1174200646]
+transform = Transform3D(1, 0, 0, 0, 0.98050165, 0.19651091, 0, -0.19651091, 0.98050165, 0.20911527, 1.150564, 2.3394861)

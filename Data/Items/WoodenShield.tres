@@ -1,0 +1,18 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Inventory/ItemData.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+Id = "wooden_shield"
+DisplayName = "Wooden Shield"
+Description = "A large wooden shield reinforced with iron bands. Bulky but sturdy."
+GridWidth = 2
+GridHeight = 3
+Weight = 4.0
+Stackable = false
+MaxStack = 1
+Tags = PackedStringArray("equipment", "shield")
+Origin = ""
+Era = ""
+Condition = "Battered"

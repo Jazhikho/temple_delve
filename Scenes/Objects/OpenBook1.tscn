@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cigxiis7m4syb"]
+
+[ext_resource type="PackedScene" uid="uid://l0kl752k3h3w" path="res://Assets/openbook1/openbook.glb" id="1_model"]
+[ext_resource type="Script" uid="uid://drfof1y0mx50a" path="res://Scripts/Interaction/Examinable.cs" id="2_examinable"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_body"]
+size = Vector3(0.21702881, 0.021352539, 0.16876954)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_interact"]
+radius = 0.8
+
+[node name="OpenBook" type="RigidBody3D" unique_id=1497526521]
+collision_layer = 2
+mass = 0.3
+continuous_cd = true
+linear_damp = 1.0
+angular_damp = 5.0
+
+[node name="Model" parent="." unique_id=1735141761 instance=ExtResource("1_model")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=456508176]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0007385239, -6.591808e-05, -0.0004003942)
+shape = SubResource("BoxShape3D_body")
+
+[node name="Examinable" type="Area3D" parent="." unique_id=1105570291]
+script = ExtResource("2_examinable")
+DisplayName = "Open Book"
+Description = "The yellowed pages are covered in dense handwriting. You can make out a passage about a hidden chamber beneath the temple's eastern wing."
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Examinable" unique_id=1547571901]
+shape = SubResource("SphereShape3D_interact")

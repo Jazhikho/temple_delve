@@ -1,0 +1,18 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Inventory/ItemData.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+Id = "ruby_gem"
+DisplayName = "Ruby Gem"
+Description = "A small, polished ruby. Glints softly in the light."
+GridWidth = 1
+GridHeight = 1
+Weight = 0.1
+Stackable = true
+MaxStack = 10
+Tags = PackedStringArray("treasure", "gem")
+Origin = ""
+Era = ""
+Condition = "Pristine"

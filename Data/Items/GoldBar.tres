@@ -1,0 +1,18 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Inventory/ItemData.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+Id = "gold_bar"
+DisplayName = "Gold Bar"
+Description = "A solid bar of gold, surprisingly heavy for its size."
+GridWidth = 2
+GridHeight = 1
+Weight = 5.0
+Stackable = false
+MaxStack = 1
+Tags = PackedStringArray("treasure", "metal")
+Origin = ""
+Era = ""
+Condition = "Pristine"

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Inventory/ItemData.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+Id = "ancient_book"
+DisplayName = "Ancient Book"
+Description = "A weathered leather-bound tome. The cover bears a faded symbol you cannot recognise."
+GridWidth = 2
+GridHeight = 2
+Weight = 0.8
+Stackable = false
+MaxStack = 1
+Tags = PackedStringArray("artifact", "book")
+Origin = ""
+Era = ""
+Condition = "Weathered"

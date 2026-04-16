@@ -1,0 +1,68 @@
+[gd_resource type="Resource" script_class="Lexicon" format=3 uid="uid://b0lexicon0001"]
+
+[ext_resource type="Script" uid="uid://cgf1haaaj3k1f" path="res://Scripts/Language/Lexicon.cs" id="1"]
+[ext_resource type="Script" uid="uid://dnsi1kjbliyw6" path="res://Scripts/Language/LexiconEntry.cs" id="2"]
+
+[sub_resource type="Resource" id="e1"]
+script = ExtResource("2")
+Word = "greetings"
+Tags = PackedStringArray("greeting")
+
+[sub_resource type="Resource" id="e2"]
+script = ExtResource("2")
+Word = "hello"
+Tags = PackedStringArray("greeting")
+
+[sub_resource type="Resource" id="e3"]
+script = ExtResource("2")
+Word = "friend"
+Tags = PackedStringArray("greeting")
+
+[sub_resource type="Resource" id="e4"]
+script = ExtResource("2")
+Word = "world"
+Tags = PackedStringArray("place")
+
+[sub_resource type="Resource" id="e5"]
+script = ExtResource("2")
+Word = "land"
+Tags = PackedStringArray("place")
+
+[sub_resource type="Resource" id="e6"]
+script = ExtResource("2")
+Word = "home"
+Tags = PackedStringArray("place")
+
+[sub_resource type="Resource" id="e7"]
+script = ExtResource("2")
+Word = "sky"
+Tags = PackedStringArray("place", "religion", "nature")
+
+[sub_resource type="Resource" id="e8"]
+script = ExtResource("2")
+Word = "temple"
+Tags = PackedStringArray("religion", "place")
+
+[sub_resource type="Resource" id="e9"]
+script = ExtResource("2")
+Word = "river"
+Tags = PackedStringArray("nature")
+
+[sub_resource type="Resource" id="e10"]
+script = ExtResource("2")
+Word = "stone"
+Tags = PackedStringArray("nature")
+
+[sub_resource type="Resource" id="e11"]
+script = ExtResource("2")
+Word = "king"
+Tags = PackedStringArray("religion")
+
+[sub_resource type="Resource" id="e12"]
+script = ExtResource("2")
+Word = "light"
+Tags = PackedStringArray("religion", "nature")
+
+[resource]
+script = ExtResource("1")
+Entries = Array[ExtResource("2")]([SubResource("e1"), SubResource("e2"), SubResource("e3"), SubResource("e4"), SubResource("e5"), SubResource("e6"), SubResource("e7"), SubResource("e8"), SubResource("e9"), SubResource("e10"), SubResource("e11"), SubResource("e12")])

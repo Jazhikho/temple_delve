@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/AnalysisWorkstation/ObjectViewer3D.cs" id="script_object_viewer"]
+
+[node name="ObjectViewer3D" type="SubViewportContainer"]
+custom_minimum_size = Vector2(256, 256)
+stretch = true
+script = ExtResource("script_object_viewer")
+
+[node name="SubViewport" type="SubViewport" parent="."]
+own_world_3d = true
+handle_input_locally = false
+size = Vector2i(256, 256)
+render_target_update_mode = 4
+
+[node name="Camera" type="Camera3D" parent="SubViewport"]
+
+[node name="DirectionalLight" type="DirectionalLight3D" parent="SubViewport"]
+
+[node name="ModelRoot" type="Node3D" parent="SubViewport"]

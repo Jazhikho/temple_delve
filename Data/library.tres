@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="InscriptionLibrary" format=3 uid="uid://b0library0001"]
+
+[ext_resource type="Script" uid="uid://nenjycn0y1em" path="res://Scripts/Language/InscriptionLibrary.cs" id="1"]
+[ext_resource type="Resource" path="res://Data/Inscriptions/hello_world.tres" id="2"]
+[ext_resource type="Resource" path="res://Data/Inscriptions/sky_temple.tres" id="3"]
+[ext_resource type="Resource" path="res://Data/Inscriptions/river_stone.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+Inscriptions = Array[Resource]([ExtResource("2"), ExtResource("3"), ExtResource("4")])

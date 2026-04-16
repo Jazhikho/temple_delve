@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://caow6j67tnrf"]
+
+[ext_resource type="PackedScene" path="res://Scenes/AnalysisWorkstation/AnalysisWorkstation.tscn" id="scene_workstation"]
+[ext_resource type="Script" uid="uid://d1ouvo04uhknk" path="res://Scripts/Player/PlayerInventory.cs" id="script_inventory"]
+[ext_resource type="Script" uid="uid://4pre6os7s38q" path="res://Scripts/Temp/AnalysisSandbox.cs" id="script_sandbox"]
+[ext_resource type="Script" uid="uid://cl0nkra5o175h" path="res://Scripts/Player/PlayerScanLibrary.cs" id="script_scan_library"]
+
+[node name="AnalysisSandbox" type="Control" unique_id=1865168072]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+script = ExtResource("script_sandbox")
+
+[node name="PlayerInventory" type="Node" parent="." unique_id=1914913169]
+script = ExtResource("script_inventory")
+
+[node name="PlayerScanLibrary" type="Node" parent="." unique_id=1577856864]
+script = ExtResource("script_scan_library")
+
+[node name="AnalysisWorkstation" parent="." unique_id=1800111335 instance=ExtResource("scene_workstation")]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2

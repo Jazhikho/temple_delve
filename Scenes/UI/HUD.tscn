@@ -1,0 +1,217 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" uid="uid://c5fb2dp1c3u44" path="res://Scripts/UI/HUD.cs" id="1_script"]
+[ext_resource type="Script" path="res://Scripts/UI/InventoryUI.cs" id="2_invgrid"]
+
+[sub_resource type="StyleBoxFlat" id="BarBg"]
+bg_color = Color(0.1, 0.1, 0.1, 0.6)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="BarFill"]
+bg_color = Color(1, 1, 1, 0.9)
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+
+[sub_resource type="StyleBoxFlat" id="ExamineBg"]
+bg_color = Color(0.05, 0.05, 0.05, 0.85)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+content_margin_left = 24.0
+content_margin_top = 16.0
+content_margin_right = 24.0
+content_margin_bottom = 16.0
+
+[sub_resource type="StyleBoxFlat" id="InvBg"]
+bg_color = Color(0.06, 0.06, 0.1, 0.92)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+content_margin_left = 16.0
+content_margin_top = 12.0
+content_margin_right = 16.0
+content_margin_bottom = 12.0
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_script")
+
+[node name="DebugLabel" type="Label" parent="."]
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 300.0
+offset_bottom = 60.0
+text = "MaxStamina: --"
+
+[node name="StaminaContainer" type="Control" parent="."]
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -216.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = 40.0
+modulate = Color(1, 1, 1, 0)
+
+[node name="StaminaBar" type="ProgressBar" parent="StaminaContainer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+max_value = 100.0
+value = 100.0
+show_percentage = false
+theme_override_styles/background = SubResource("BarBg")
+theme_override_styles/fill = SubResource("BarFill")
+
+[node name="InteractionPrompt" type="Label" parent="."]
+visible = false
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -200.0
+offset_top = -64.0
+offset_right = 200.0
+offset_bottom = -32.0
+theme_override_font_sizes/font_size = 18
+horizontal_alignment = 1
+vertical_alignment = 1
+text = "[E] Examine"
+
+[node name="ExaminePanel" type="PanelContainer" parent="."]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -200.0
+offset_top = -90.0
+offset_right = 200.0
+offset_bottom = 90.0
+theme_override_styles/panel = SubResource("ExamineBg")
+
+[node name="VBox" type="VBoxContainer" parent="ExaminePanel"]
+layout_mode = 2
+custom_minimum_size = Vector2(360, 0)
+
+[node name="ExamineName" type="Label" parent="ExaminePanel/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+horizontal_alignment = 1
+text = "Object Name"
+
+[node name="Spacer" type="Control" parent="ExaminePanel/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 8)
+
+[node name="ExamineDesc" type="Label" parent="ExaminePanel/VBox"]
+layout_mode = 2
+horizontal_alignment = 1
+autowrap_mode = 2
+text = "Description goes here."
+
+[node name="Spacer2" type="Control" parent="ExaminePanel/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 12)
+
+[node name="ExamineAction" type="Label" parent="ExaminePanel/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9, 0.85, 0.5, 1)
+horizontal_alignment = 1
+text = "[Esc] Close"
+
+[node name="EventLog" type="Label" parent="."]
+offset_left = 16.0
+offset_top = 70.0
+offset_right = 420.0
+offset_bottom = 260.0
+theme_override_colors/font_color = Color(0.7, 0.9, 0.7, 1)
+theme_override_font_sizes/font_size = 14
+vertical_alignment = 2
+text = ""
+
+[node name="InventoryLabel" type="Label" parent="."]
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -260.0
+offset_top = -160.0
+offset_right = -16.0
+offset_bottom = -16.0
+theme_override_colors/font_color = Color(0.85, 0.85, 0.85, 1)
+theme_override_font_sizes/font_size = 14
+horizontal_alignment = 2
+vertical_alignment = 2
+text = "Inventory (0)"
+
+[node name="InventoryScreen" type="PanelContainer" parent="."]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -225.0
+offset_top = -195.0
+offset_right = 225.0
+offset_bottom = 195.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("InvBg")
+
+[node name="MarginContainer" type="MarginContainer" parent="InventoryScreen"]
+layout_mode = 2
+
+[node name="VBox" type="VBoxContainer" parent="InventoryScreen/MarginContainer"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="InventoryScreen/MarginContainer/VBox"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+text = "Backpack"
+
+[node name="Spacer" type="Control" parent="InventoryScreen/MarginContainer/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 8)
+
+[node name="InventoryGrid" type="Control" parent="InventoryScreen/MarginContainer/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(384, 240)
+script = ExtResource("2_invgrid")
+
+[node name="Spacer2" type="Control" parent="InventoryScreen/MarginContainer/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 4)
+
+[node name="ItemInfoLabel" type="Label" parent="InventoryScreen/MarginContainer/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 20)
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1
+text = ""
+
+[node name="Spacer3" type="Control" parent="InventoryScreen/MarginContainer/VBox"]
+layout_mode = 2
+custom_minimum_size = Vector2(0, 4)
+
+[node name="WeightLabel" type="Label" parent="InventoryScreen/MarginContainer/VBox"]
+layout_mode = 2
+horizontal_alignment = 1
+text = "Weight: 0.0 / 15.0 kg"
+
+[node name="CloseLabel" type="Label" parent="InventoryScreen/MarginContainer/VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.6, 0.6, 0.6, 1)
+theme_override_font_sizes/font_size = 12
+horizontal_alignment = 1
+text = "WASD Move     [Q] Drop     [I] or [Esc] Close"

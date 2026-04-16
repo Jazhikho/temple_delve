@@ -1,0 +1,15 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE (C# / Godot on Windows)
+.vs/
+*.csproj.user
+*.suo
+*.userosscache
+.idea/

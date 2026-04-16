@@ -1,0 +1,52 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/AnalysisWorkstation/ScanTagPanel.cs" id="script_scan_tag_panel"]
+
+[node name="ScanTagPanel" type="PanelContainer"]
+script = ExtResource("script_scan_tag_panel")
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="TitleLabel" type="Label" parent="VBox"]
+layout_mode = 2
+text = "Scan Tags"
+theme_override_font_sizes/font_size = 16
+
+[node name="LocationRow" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+
+[node name="LocationKeyLabel" type="Label" parent="VBox/LocationRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(80, 0)
+text = "Location"
+
+[node name="LocationValueLabel" type="Label" parent="VBox/LocationRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "—"
+
+[node name="FunctionRow" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+
+[node name="FunctionKeyLabel" type="Label" parent="VBox/FunctionRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(80, 0)
+text = "Function"
+
+[node name="FunctionOption" type="OptionButton" parent="VBox/FunctionRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PeriodRow" type="HBoxContainer" parent="VBox"]
+layout_mode = 2
+
+[node name="PeriodKeyLabel" type="Label" parent="VBox/PeriodRow"]
+layout_mode = 2
+custom_minimum_size = Vector2(80, 0)
+text = "Period"
+
+[node name="PeriodOption" type="OptionButton" parent="VBox/PeriodRow"]
+layout_mode = 2
+size_flags_horizontal = 3

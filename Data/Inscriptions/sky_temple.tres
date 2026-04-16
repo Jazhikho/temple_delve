@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="InscriptionData" format=3]
+
+[ext_resource type="Script" uid="uid://quac0b2nu4na" path="res://Scripts/Language/InscriptionData.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+Id = "sky_temple"
+Title = "Sky Temple"
+Glyphs = PackedStringArray("Sky", "World")
+ContextTags = PackedStringArray("religion", "place")

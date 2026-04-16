@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://b0main0000001"]
+
+[ext_resource type="PackedScene" uid="uid://b0libpanel001" path="res://Scenes/UI/LibraryPanel.tscn" id="1"]
+[ext_resource type="PackedScene" uid="uid://b0inscr000001" path="res://Scenes/UI/Inscription.tscn" id="2"]
+[ext_resource type="PackedScene" uid="uid://b0candpnl0001" path="res://Scenes/UI/CandidatePanel.tscn" id="3"]
+[ext_resource type="PackedScene" uid="uid://b0token000001" path="res://Scenes/UI/Token.tscn" id="4"]
+[ext_resource type="Resource" uid="uid://b0library0001" path="res://Data/library.tres" id="5"]
+[ext_resource type="Resource" uid="uid://b0lexicon0001" path="res://Data/lexicon.tres" id="6"]
+[ext_resource type="Resource" uid="uid://b0knowledge01" path="res://Data/player_knowledge.tres" id="7"]
+
+[node name="Main" type="MarginContainer" unique_id=1722828728]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 32
+theme_override_constants/margin_top = 32
+theme_override_constants/margin_right = 32
+theme_override_constants/margin_bottom = 32
+
+[node name="HBox" type="HBoxContainer" parent="." unique_id=915364120]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="LibraryPanel" parent="HBox" unique_id=1467397298 instance=ExtResource("1")]
+layout_mode = 2
+size_flags_vertical = 0
+Library = ExtResource("5")
+Knowledge = ExtResource("7")
+
+[node name="Center" type="VBoxContainer" parent="HBox" unique_id=1389155075]
+layout_mode = 2
+size_flags_horizontal = 3
+alignment = 1
+
+[node name="Inscription" parent="HBox/Center" unique_id=547038816 instance=ExtResource("2")]
+layout_mode = 2
+size_flags_horizontal = 4
+TokenScene = ExtResource("4")
+Knowledge = ExtResource("7")
+
+[node name="CandidatePanel" parent="HBox" unique_id=1515592830 instance=ExtResource("3")]
+layout_mode = 2
+size_flags_vertical = 0
+Lexicon = ExtResource("6")
+Library = ExtResource("5")
+Knowledge = ExtResource("7")
+
+[connection signal="DiscoveryChanged" from="HBox/LibraryPanel" to="HBox/CandidatePanel" method="Refresh"]
+[connection signal="InscriptionChosen" from="HBox/LibraryPanel" to="HBox/Center/Inscription" method="LoadInscription"]
+[connection signal="SelectionChanged" from="HBox/Center/Inscription" to="HBox/CandidatePanel" method="OnSelectionChanged"]
+[connection signal="CandidateChosen" from="HBox/CandidatePanel" to="HBox/Center/Inscription" method="CommitGuess"]

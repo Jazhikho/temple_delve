@@ -1,0 +1,279 @@
+[gd_scene format=3 uid="uid://dm06jdsqbv15j"]
+
+[ext_resource type="PackedScene" uid="uid://6ijkr4xppw3s" path="res://Scenes/Player.tscn" id="1_player"]
+[ext_resource type="PackedScene" path="res://Scenes/UI/HUD.tscn" id="2_hud"]
+[ext_resource type="PackedScene" path="res://Scenes/Objects/Table1.tscn" id="3_table"]
+[ext_resource type="PackedScene" path="res://Scenes/Objects/Book1.tscn" id="4_book"]
+[ext_resource type="PackedScene" path="res://Scenes/Objects/OpenBook1.tscn" id="5_openbook"]
+[ext_resource type="PackedScene" path="res://Scripts/Temp/TestPickup.tscn" id="6_testpickup"]
+[ext_resource type="Resource" path="res://Data/Items/RubyGem.tres" id="7_gem"]
+[ext_resource type="Resource" path="res://Data/Items/Potion.tres" id="8_potion"]
+[ext_resource type="Resource" path="res://Data/Items/AncientTablet.tres" id="9_tablet"]
+[ext_resource type="Resource" path="res://Data/Items/GoldBar.tres" id="10_gold"]
+[ext_resource type="Resource" path="res://Data/Items/WoodenShield.tres" id="11_shield"]
+
+[sub_resource type="ProceduralSkyMaterial" id="SkyMat"]
+
+[sub_resource type="Sky" id="Sky"]
+sky_material = SubResource("SkyMat")
+
+[sub_resource type="Environment" id="Env"]
+background_mode = 2
+sky = SubResource("Sky")
+ambient_light_source = 3
+tonemap_mode = 3
+
+[sub_resource type="StandardMaterial3D" id="GroundMat"]
+albedo_color = Color(0.35, 0.35, 0.35, 1)
+
+[sub_resource type="PlaneMesh" id="GroundMesh"]
+material = SubResource("GroundMat")
+size = Vector2(50, 50)
+
+[sub_resource type="WorldBoundaryShape3D" id="GroundShape"]
+
+[sub_resource type="StandardMaterial3D" id="ClimbMat"]
+albedo_color = Color(0.3, 0.7, 0.3, 1)
+
+[sub_resource type="BoxMesh" id="ClimbBlockMesh"]
+material = SubResource("ClimbMat")
+size = Vector3(4, 2.5, 4)
+
+[sub_resource type="BoxShape3D" id="ClimbBlockShape"]
+size = Vector3(4, 2.5, 4)
+
+[sub_resource type="StandardMaterial3D" id="WallMat"]
+albedo_color = Color(0.7, 0.3, 0.3, 1)
+
+[sub_resource type="BoxMesh" id="LowerWallMesh"]
+material = SubResource("WallMat")
+size = Vector3(4, 2.5, 0.5)
+
+[sub_resource type="BoxShape3D" id="LowerWallShape"]
+size = Vector3(4, 2.5, 0.5)
+
+[sub_resource type="BoxMesh" id="UpperWallMesh"]
+material = SubResource("WallMat")
+size = Vector3(4, 4, 1)
+
+[sub_resource type="BoxShape3D" id="UpperWallShape"]
+size = Vector3(4, 4, 1)
+
+[sub_resource type="StandardMaterial3D" id="ClimbWallMat"]
+albedo_color = Color(0.85, 0.6, 0.2, 1)
+
+[sub_resource type="BoxMesh" id="ClimbWallMesh"]
+material = SubResource("ClimbWallMat")
+size = Vector3(4, 5, 0.5)
+
+[sub_resource type="BoxShape3D" id="ClimbWallShape"]
+size = Vector3(4, 5, 0.5)
+
+[sub_resource type="StandardMaterial3D" id="ParkourMat"]
+albedo_color = Color(0.35, 0.55, 0.85, 1)
+
+[sub_resource type="BoxMesh" id="VaultMesh"]
+material = SubResource("ParkourMat")
+size = Vector3(2, 0.7, 0.5)
+
+[sub_resource type="BoxShape3D" id="VaultShape"]
+size = Vector3(2, 0.7, 0.5)
+
+[sub_resource type="BoxMesh" id="BarMesh"]
+material = SubResource("ParkourMat")
+size = Vector3(2, 0.3, 0.6)
+
+[sub_resource type="BoxShape3D" id="BarShape"]
+size = Vector3(2, 0.3, 0.6)
+
+[sub_resource type="BoxMesh" id="StepMesh"]
+material = SubResource("ParkourMat")
+size = Vector3(1.5, 0.6, 1.5)
+
+[sub_resource type="BoxShape3D" id="StepShape"]
+size = Vector3(1.5, 0.6, 1.5)
+
+[sub_resource type="BoxMesh" id="BeamMesh"]
+material = SubResource("ParkourMat")
+size = Vector3(0.3, 0.3, 6)
+
+[sub_resource type="BoxShape3D" id="BeamShape"]
+size = Vector3(0.3, 0.3, 6)
+
+[node name="Sandbox" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.707107, 0.707107, 0, -0.707107, 0.707107, 0, 10, 0)
+shadow_enabled = true
+
+[node name="Ground" type="StaticBody3D" parent="."]
+
+[node name="GroundMesh" type="MeshInstance3D" parent="Ground"]
+mesh = SubResource("GroundMesh")
+
+[node name="GroundCollision" type="CollisionShape3D" parent="Ground"]
+shape = SubResource("GroundShape")
+
+[node name="ClimbableBlock" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 1.25, -8)
+
+[node name="Mesh" type="MeshInstance3D" parent="ClimbableBlock"]
+mesh = SubResource("ClimbBlockMesh")
+
+[node name="Col" type="CollisionShape3D" parent="ClimbableBlock"]
+shape = SubResource("ClimbBlockShape")
+
+[node name="WallStructure" type="StaticBody3D" parent="."]
+
+[node name="LowerMesh" type="MeshInstance3D" parent="WallStructure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 1.25, -8)
+mesh = SubResource("LowerWallMesh")
+
+[node name="LowerCol" type="CollisionShape3D" parent="WallStructure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 1.25, -8)
+shape = SubResource("LowerWallShape")
+
+[node name="UpperMesh" type="MeshInstance3D" parent="WallStructure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 4.5, -8.75)
+mesh = SubResource("UpperWallMesh")
+
+[node name="UpperCol" type="CollisionShape3D" parent="WallStructure"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 4.5, -8.75)
+shape = SubResource("UpperWallShape")
+
+[node name="ClimbableWall" type="StaticBody3D" parent="." groups=["Climbable"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.5, -8)
+
+[node name="Mesh" type="MeshInstance3D" parent="ClimbableWall"]
+mesh = SubResource("ClimbWallMesh")
+
+[node name="Col" type="CollisionShape3D" parent="ClimbableWall"]
+shape = SubResource("ClimbWallShape")
+
+[node name="VaultBox" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0.35, 0)
+
+[node name="Mesh" type="MeshInstance3D" parent="VaultBox"]
+mesh = SubResource("VaultMesh")
+
+[node name="Col" type="CollisionShape3D" parent="VaultBox"]
+shape = SubResource("VaultShape")
+
+[node name="SlideBar" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0.85, 4)
+
+[node name="Mesh" type="MeshInstance3D" parent="SlideBar"]
+mesh = SubResource("BarMesh")
+
+[node name="Col" type="CollisionShape3D" parent="SlideBar"]
+shape = SubResource("BarShape")
+
+[node name="DuckBar" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 1.35, 8)
+
+[node name="Mesh" type="MeshInstance3D" parent="DuckBar"]
+mesh = SubResource("BarMesh")
+
+[node name="Col" type="CollisionShape3D" parent="DuckBar"]
+shape = SubResource("BarShape")
+
+[node name="BalanceStep" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0.3, -3.5)
+
+[node name="Mesh" type="MeshInstance3D" parent="BalanceStep"]
+mesh = SubResource("StepMesh")
+
+[node name="Col" type="CollisionShape3D" parent="BalanceStep"]
+shape = SubResource("StepShape")
+
+[node name="BalanceBeam" type="StaticBody3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0.45, 0.5)
+
+[node name="Mesh" type="MeshInstance3D" parent="BalanceBeam"]
+mesh = SubResource("BeamMesh")
+
+[node name="Col" type="CollisionShape3D" parent="BalanceBeam"]
+shape = SubResource("BeamShape")
+
+[node name="Table" parent="." instance=ExtResource("3_table")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.589, 0.001, 5.025)
+
+[node name="Book1" parent="." instance=ExtResource("4_book")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.049, 0.85, 4.871)
+
+[node name="OpenBook" parent="." instance=ExtResource("5_openbook")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.351, 0.85, 5.046)
+
+[node name="TestGem" parent="." instance=ExtResource("6_testpickup")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.05, 3)
+ItemColor = Color(0.9, 0.15, 0.15, 1)
+ItemSize = Vector3(0.1, 0.1, 0.1)
+
+[node name="PickupItem" parent="TestGem"]
+Data = ExtResource("7_gem")
+Quantity = 3
+
+[node name="TestPotion1" parent="." instance=ExtResource("6_testpickup")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0.15, 3)
+ItemColor = Color(0.2, 0.8, 0.3, 1)
+ItemSize = Vector3(0.08, 0.3, 0.08)
+
+[node name="PickupItem" parent="TestPotion1"]
+Data = ExtResource("8_potion")
+Quantity = 1
+
+[node name="TestPotion2" parent="." instance=ExtResource("6_testpickup")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1, 0.15, 3)
+ItemColor = Color(0.2, 0.8, 0.3, 1)
+ItemSize = Vector3(0.08, 0.3, 0.08)
+
+[node name="PickupItem" parent="TestPotion2"]
+Data = ExtResource("8_potion")
+Quantity = 2
+
+[node name="TestTablet1" parent="." instance=ExtResource("6_testpickup")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.05, 3)
+ItemColor = Color(0.85, 0.55, 0.15, 1)
+ItemSize = Vector3(0.3, 0.1, 0.3)
+
+[node name="PickupItem" parent="TestTablet1"]
+Data = ExtResource("9_tablet")
+
+[node name="TestTablet2" parent="." instance=ExtResource("6_testpickup")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1, 0.05, 3)
+ItemColor = Color(0.85, 0.55, 0.15, 1)
+ItemSize = Vector3(0.3, 0.1, 0.3)
+
+[node name="PickupItem" parent="TestTablet2"]
+Data = ExtResource("9_tablet")
+
+[node name="TestGold1" parent="." instance=ExtResource("6_testpickup")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2, 0.06, 3)
+ItemColor = Color(0.95, 0.85, 0.2, 1)
+ItemSize = Vector3(0.25, 0.12, 0.1)
+
+[node name="PickupItem" parent="TestGold1"]
+Data = ExtResource("10_gold")
+
+[node name="TestGold2" parent="." instance=ExtResource("6_testpickup")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.06, 3)
+ItemColor = Color(0.95, 0.85, 0.2, 1)
+ItemSize = Vector3(0.25, 0.12, 0.1)
+
+[node name="PickupItem" parent="TestGold2"]
+Data = ExtResource("10_gold")
+
+[node name="TestShield" parent="." instance=ExtResource("6_testpickup")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0.25, 3)
+ItemColor = Color(0.3, 0.5, 0.85, 1)
+ItemSize = Vector3(0.5, 0.5, 0.06)
+
+[node name="PickupItem" parent="TestShield"]
+Data = ExtResource("11_shield")
+
+[node name="Player" parent="." instance=ExtResource("1_player")]
+
+[node name="HUD" parent="." instance=ExtResource("2_hud")]

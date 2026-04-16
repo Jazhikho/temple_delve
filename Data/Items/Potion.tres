@@ -1,0 +1,18 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Inventory/ItemData.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+Id = "potion"
+DisplayName = "Potion"
+Description = "A corked glass bottle containing a murky green liquid."
+GridWidth = 1
+GridHeight = 2
+Weight = 0.5
+Stackable = true
+MaxStack = 5
+Tags = PackedStringArray("consumable")
+Origin = ""
+Era = ""
+Condition = "Sealed"

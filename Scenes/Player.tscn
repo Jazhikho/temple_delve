@@ -1,0 +1,116 @@
+[gd_scene format=3 uid="uid://6ijkr4xppw3s"]
+
+[ext_resource type="Script" uid="uid://dauys0hacrrk4" path="res://Scripts/Player/PlayerController.cs" id="1_ctrl"]
+[ext_resource type="Script" uid="uid://ca76yl7s74xay" path="res://Scripts/Player/PlayerCamera.cs" id="2_cam"]
+[ext_resource type="Script" uid="uid://bhyv6x1avbnno" path="res://Scripts/Player/PlayerStamina.cs" id="3_stam"]
+[ext_resource type="Script" uid="uid://hmnclwy7bbi0" path="res://Scripts/Player/States/GroundedState.cs" id="4_gnd"]
+[ext_resource type="Script" uid="uid://bi0ss7co1bvaq" path="res://Scripts/Player/States/AirborneState.cs" id="5_air"]
+[ext_resource type="Script" uid="uid://blc86gwiim0ox" path="res://Scripts/Player/States/HangingState.cs" id="6_hang"]
+[ext_resource type="Script" uid="uid://cmdpi7k8jl1ig" path="res://Scripts/Player/States/ClimbingState.cs" id="7_clmb"]
+[ext_resource type="Script" uid="uid://b6o1it31fa6ej" path="res://Scripts/Player/States/MantlingState.cs" id="8_mntl"]
+[ext_resource type="Script" uid="uid://bu6w5gxoh17vy" path="res://Scripts/Player/States/BalancingState.cs" id="9_bal"]
+[ext_resource type="Script" uid="uid://dw5c16r21eogf" path="res://Scripts/Player/States/ExaminingState.cs" id="10_exam"]
+[ext_resource type="Script" uid="uid://bhg0jn74dyd81" path="res://Scripts/Player/States/ParkourState.cs" id="11_pk"]
+[ext_resource type="Script" uid="uid://d1ouvo04uhknk" path="res://Scripts/Player/PlayerInventory.cs" id="12_inv"]
+[ext_resource type="Script" uid="uid://dj3mbj46yalw4" path="res://Scripts/Interaction/InteractionManager.cs" id="13_inter"]
+[ext_resource type="Script" path="res://Scripts/Player/States/InventoryState.cs" id="14_invstate"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_interact"]
+size = Vector3(0.6, 1.7, 0.4)
+
+[sub_resource type="StandardMaterial3D" id="PlayerMat"]
+albedo_color = Color(0.2, 0.4, 0.8, 1)
+
+[sub_resource type="BoxMesh" id="PlayerMesh"]
+material = SubResource("PlayerMat")
+size = Vector3(0.6, 1.8, 0.4)
+
+[sub_resource type="BoxShape3D" id="PlayerShape"]
+size = Vector3(0.6, 1.8, 0.4)
+
+[node name="Player" type="CharacterBody3D"]
+script = ExtResource("1_ctrl")
+
+[node name="Stamina" type="Node" parent="."]
+script = ExtResource("3_stam")
+
+[node name="States" type="Node" parent="."]
+
+[node name="Grounded" type="Node" parent="States"]
+script = ExtResource("4_gnd")
+
+[node name="Airborne" type="Node" parent="States"]
+script = ExtResource("5_air")
+
+[node name="Hanging" type="Node" parent="States"]
+script = ExtResource("6_hang")
+
+[node name="Climbing" type="Node" parent="States"]
+script = ExtResource("7_clmb")
+
+[node name="Mantling" type="Node" parent="States"]
+script = ExtResource("8_mntl")
+
+[node name="Balancing" type="Node" parent="States"]
+script = ExtResource("9_bal")
+
+[node name="Parkour" type="Node" parent="States"]
+script = ExtResource("11_pk")
+
+[node name="Examining" type="Node" parent="States"]
+script = ExtResource("10_exam")
+
+[node name="Inventory" type="Node" parent="States"]
+script = ExtResource("14_invstate")
+
+[node name="Inventory" type="Node" parent="."]
+script = ExtResource("12_inv")
+
+[node name="InteractionManager" type="Area3D" parent="."]
+collision_layer = 0
+collision_mask = 16
+monitorable = false
+script = ExtResource("13_inter")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractionManager"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 1.4901161e-08)
+shape = SubResource("BoxShape3D_interact")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+mesh = SubResource("PlayerMesh")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("PlayerShape")
+
+[node name="CameraRoot" type="Node3D" parent="."]
+script = ExtResource("2_cam")
+
+[node name="CameraPivot" type="Node3D" parent="CameraRoot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, 0)
+
+[node name="Camera3D" type="Camera3D" parent="CameraRoot/CameraPivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 3)
+current = true
+fov = 70.0
+
+[node name="WallCheck" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+target_position = Vector3(0, 0, -1)
+
+[node name="LedgeCheck" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.2, 0)
+target_position = Vector3(0, 0, -1)
+
+[node name="ParkourLow" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
+target_position = Vector3(0, 0, -1.2)
+
+[node name="ParkourMid" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+target_position = Vector3(0, 0, -1.2)
+
+[node name="ParkourHigh" type="RayCast3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
+target_position = Vector3(0, 0, -1.2)
