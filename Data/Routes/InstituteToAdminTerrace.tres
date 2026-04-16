@@ -1,0 +1,11 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/World/TransitRoute.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+FromSiteId = "institute"
+ToSiteId = "admin_terrace"
+TravelDescription = "An escort leads you along the administrative road. Checkpoint guards wave the vehicle through after inspecting your permit."
+IsBlocked = false
+BlockedReason = ""

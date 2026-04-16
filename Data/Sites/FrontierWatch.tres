@@ -1,0 +1,12 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/World/SiteData.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+SiteId = "frontier_watch"
+DisplayName = "Frontier Watch Complex"
+Description = "A fortified observation post near the contested border. Watchtowers and supply bunkers dot the ridge."
+ScenePath = "res://Scenes/Sites/FrontierWatch.tscn"
+MapPosition = Vector2(650, 350)
+IsAvailable = true

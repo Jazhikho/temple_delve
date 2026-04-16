@@ -1,0 +1,19 @@
+[gd_resource type="Resource" load_steps=13 format=3]
+
+[ext_resource type="Script" path="res://Scripts/World/RegionMapData.cs" id="1"]
+[ext_resource type="Resource" path="res://Data/Sites/Institute.tres" id="2"]
+[ext_resource type="Resource" path="res://Data/Sites/ContactShrine.tres" id="3"]
+[ext_resource type="Resource" path="res://Data/Sites/AdminTerrace.tres" id="4"]
+[ext_resource type="Resource" path="res://Data/Sites/FrontierWatch.tres" id="5"]
+[ext_resource type="Resource" path="res://Data/Sites/SchoolRuins.tres" id="6"]
+[ext_resource type="Resource" path="res://Data/Sites/LateArchive.tres" id="7"]
+[ext_resource type="Resource" path="res://Data/Routes/InstituteToContactShrine.tres" id="8"]
+[ext_resource type="Resource" path="res://Data/Routes/InstituteToAdminTerrace.tres" id="9"]
+[ext_resource type="Resource" path="res://Data/Routes/InstituteToFrontierWatch.tres" id="10"]
+[ext_resource type="Resource" path="res://Data/Routes/InstituteToSchoolRuins.tres" id="11"]
+[ext_resource type="Resource" path="res://Data/Routes/InstituteToLateArchive.tres" id="12"]
+
+[resource]
+script = ExtResource("1")
+Sites = [ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5"), ExtResource("6"), ExtResource("7")]
+Routes = [ExtResource("8"), ExtResource("9"), ExtResource("10"), ExtResource("11"), ExtResource("12")]

@@ -1,0 +1,12 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/World/SiteData.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+SiteId = "admin_terrace"
+DisplayName = "Administrative Terrace"
+Description = "A tiered government complex overlooking the valley. Bureaucratic records and sealed chambers line the upper levels."
+ScenePath = "res://Scenes/Sites/AdminTerrace.tscn"
+MapPosition = Vector2(550, 180)
+IsAvailable = true

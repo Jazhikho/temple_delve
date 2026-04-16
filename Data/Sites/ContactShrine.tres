@@ -1,0 +1,12 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/World/SiteData.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+SiteId = "contact_shrine"
+DisplayName = "Contact Shrine / Memorial Court"
+Description = "A weathered memorial complex in the foothills. Inscribed pillars surround a central court where offerings are still left by locals."
+ScenePath = "res://Scenes/Sites/ContactShrine.tscn"
+MapPosition = Vector2(250, 150)
+IsAvailable = true

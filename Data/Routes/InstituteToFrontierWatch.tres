@@ -1,0 +1,11 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/World/TransitRoute.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+FromSiteId = "institute"
+ToSiteId = "frontier_watch"
+TravelDescription = "A military transport rumbles along the frontier road. Dust columns rise from the ridge ahead."
+IsBlocked = true
+BlockedReason = "Active fighting reported along the frontier road. No civilian transit authorized."

@@ -1,0 +1,11 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/World/TransitRoute.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+FromSiteId = "institute"
+ToSiteId = "late_archive"
+TravelDescription = "The road narrows as it climbs into the cliffs. Your escort checks the sealed-access paperwork twice before proceeding."
+IsBlocked = true
+BlockedReason = "Access requires a sealed permit from the Cultural Ministry. Current applications are suspended."

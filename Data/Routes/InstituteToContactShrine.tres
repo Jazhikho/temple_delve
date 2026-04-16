@@ -1,0 +1,11 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/World/TransitRoute.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+FromSiteId = "institute"
+ToSiteId = "contact_shrine"
+TravelDescription = "The convoy follows a winding road through the foothills to the memorial court. The air grows heavy with incense as you approach."
+IsBlocked = false
+BlockedReason = ""

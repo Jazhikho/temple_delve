@@ -1,0 +1,12 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/World/SiteData.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+SiteId = "late_archive"
+DisplayName = "Late Archive Refuge"
+Description = "A hidden archive carved into a cliff face, used as a refuge during the last conflict. Sealed doors guard the deeper chambers."
+ScenePath = "res://Scenes/Sites/LateArchive.tscn"
+MapPosition = Vector2(500, 460)
+IsAvailable = true

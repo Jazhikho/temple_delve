@@ -1,0 +1,12 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/World/SiteData.cs" id="1"]
+
+[resource]
+script = ExtResource("1")
+SiteId = "school_ruins"
+DisplayName = "School / Mission Ruins"
+Description = "An abandoned school compound on the village outskirts. Overgrown walls frame collapsed classrooms and a partially intact library wing."
+ScenePath = "res://Scenes/Sites/SchoolRuins.tscn"
+MapPosition = Vector2(300, 430)
+IsAvailable = true
