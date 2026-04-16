@@ -13,3 +13,18 @@ Desktop.ini
 *.suo
 *.userosscache
 .idea/
+
+# Large files
+/Assets/
+*.glb
+*.glb.import
+*.jpg
+*.jpg.import
+*.png
+*.png.import
+*.gif
+*.gif.import
+*.bmp
+*.bmp.import
+*.tiff
+*.tiff.import
