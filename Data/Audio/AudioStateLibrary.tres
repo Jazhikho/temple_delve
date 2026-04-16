@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="AudioStateLibrary" load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Audio/AudioStateLibrary.cs" id="1_lib"]
+[ext_resource type="Resource" path="res://Data/Audio/SilenceState.tres" id="2_silence"]
+[ext_resource type="Resource" path="res://Data/Audio/ExploreState.tres" id="3_explore"]
+[ext_resource type="Resource" path="res://Data/Audio/MenuState.tres" id="4_menu"]
+
+[resource]
+script = ExtResource("1_lib")
+SilenceState = ExtResource("2_silence")
+ExploreState = ExtResource("3_explore")
+MenuState = ExtResource("4_menu")

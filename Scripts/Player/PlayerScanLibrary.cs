@@ -127,4 +127,78 @@ public partial class PlayerScanLibrary : Node
         entry.PeriodTag = periodTag;
         EmitSignal(SignalName.Changed);
     }
+
+    /// <summary>
+    /// Serializes scan entries into save-ready records.
+    /// </summary>
+    /// <returns>List of scan saves; mesh/texture only when ResourcePath is set.</returns>
+    public System.Collections.Generic.List<ScanSave> CaptureSaveState()
+    {
+        System.Collections.Generic.List<ScanSave> result =
+            new System.Collections.Generic.List<ScanSave>();
+
+        foreach (System.Collections.Generic.KeyValuePair<string, ScanEntry> pair in _scans)
+        {
+            ScanEntry entry = pair.Value;
+            ScanSave save = new ScanSave();
+            save.Id = entry.Id;
+            save.Name = entry.Name;
+            save.Description = entry.Description;
+            save.LocationTag = entry.LocationTag;
+            save.FunctionTag = entry.FunctionTag;
+            save.PeriodTag = entry.PeriodTag;
+            save.ScenePath = entry.ScenePath;
+
+            if (entry.Thumbnail != null)
+            {
+                save.ThumbnailPath = entry.Thumbnail.ResourcePath;
+            }
+
+            if (entry.PreviewMesh != null)
+            {
+                save.PreviewMeshPath = entry.PreviewMesh.ResourcePath;
+            }
+
+            result.Add(save);
+        }
+
+        return result;
+    }
+
+    /// <summary>
+    /// Replaces all scan entries with saved data, reloading resources when paths exist.
+    /// </summary>
+    /// <param name="savedScans">Serialized scans from disk.</param>
+    public void ApplySaveState(System.Collections.Generic.List<ScanSave> savedScans)
+    {
+        _scans.Clear();
+        if (savedScans != null)
+        {
+            foreach (ScanSave save in savedScans)
+            {
+                ScanEntry entry = new ScanEntry();
+                entry.Id = save.Id;
+                entry.Name = save.Name;
+                entry.Description = save.Description;
+                entry.LocationTag = save.LocationTag;
+                entry.FunctionTag = save.FunctionTag;
+                entry.PeriodTag = save.PeriodTag;
+                entry.ScenePath = save.ScenePath;
+
+                if (!string.IsNullOrEmpty(save.ThumbnailPath))
+                {
+                    entry.Thumbnail = GD.Load<Texture2D>(save.ThumbnailPath);
+                }
+
+                if (!string.IsNullOrEmpty(save.PreviewMeshPath))
+                {
+                    entry.PreviewMesh = GD.Load<Mesh>(save.PreviewMeshPath);
+                }
+
+                _scans[save.Id] = entry;
+            }
+        }
+
+        EmitSignal(SignalName.Changed);
+    }
 }

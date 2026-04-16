@@ -7,6 +7,7 @@ This document highlights the important files and folders used by the playable Go
 ```text
 temple_delve/
 ├── project.godot
+├── default_bus_layout.tres
 ├── README.md
 ├── LICENSE
 ├── Assets/
@@ -18,6 +19,12 @@ temple_delve/
 │   ├── lexicon.tres
 │   ├── library.tres
 │   ├── player_knowledge.tres
+│   ├── Audio/
+│   │   ├── AudioStateLibrary.tres
+│   │   ├── DefaultAudioSettings.tres
+│   │   ├── ExploreState.tres
+│   │   ├── MenuState.tres
+│   │   └── SilenceState.tres
 │   ├── Inscriptions/
 │   │   ├── hello_world.tres
 │   │   ├── river_stone.tres
@@ -35,10 +42,19 @@ temple_delve/
 │   ├── ProjectStructure.md
 │   └── TaskList.md
 ├── Scenes/
+│   ├── Boot.tscn
 │   ├── Sandbox.tscn
 │   ├── AnalysisSandbox.tscn
 │   ├── Player.tscn
 │   ├── Translator.tscn
+│   ├── Audio/
+│   │   └── AudioManager.tscn
+│   ├── Core/
+│   │   ├── GameManager.tscn
+│   │   └── WorldFlags.tscn
+│   ├── World/
+│   │   ├── SiteManager.tscn
+│   │   └── WorldState.tscn
 │   ├── AnalysisWorkstation/
 │   │   ├── AnalysisStage.tscn
 │   │   ├── AnalysisWorkstation.tscn
@@ -47,15 +63,40 @@ temple_delve/
 │   │   └── SourceListPanel.tscn
 │   ├── Objects/
 │   │   ├── Book1.tscn
+│   │   ├── DroppedPickup.tscn
 │   │   ├── OpenBook1.tscn
 │   │   └── Table1.tscn
 │   └── UI/
+│       ├── AudioSettingsMenu.tscn
 │       ├── CandidatePanel.tscn
 │       ├── HUD.tscn
 │       ├── Inscription.tscn
 │       ├── LibraryPanel.tscn
+│       ├── PauseMenu.tscn
+│       ├── SaveLoadMenu.tscn
 │       └── Token.tscn
 └── Scripts/
+    ├── Core/
+    │   ├── GameManager.cs
+    │   ├── InventoryItemSave.cs
+    │   ├── ObjectStateRecordSave.cs
+    │   ├── PlayerSaveData.cs
+    │   ├── PropertyBagEntry.cs
+    │   ├── SaveData.cs
+    │   ├── SaveMetadata.cs
+    │   ├── SaveSystem.cs
+    │   ├── ScanSave.cs
+    │   ├── SiteStateSave.cs
+    │   ├── SpawnedItemRecordSave.cs
+    │   ├── Vec3Save.cs
+    │   └── WorldFlags.cs
+    ├── Audio/
+    │   ├── AudioBusName.cs
+    │   ├── AudioManager.cs
+    │   ├── AudioSettingsResource.cs
+    │   ├── AudioState.cs
+    │   ├── AudioStateConfig.cs
+    │   └── AudioStateLibrary.cs
     ├── AnalysisWorkstation/
     │   ├── AnalysisStage.cs
     │   ├── AnalysisWorkstation.cs
@@ -96,21 +137,37 @@ temple_delve/
     │       ├── InventoryState.cs
     │       ├── MantlingState.cs
     │       └── ParkourState.cs
+    ├── World/
+    │   ├── ObjectStateRecord.cs
+    │   ├── PersistentObject.cs
+    │   ├── RegionMapData.cs
+    │   ├── SiteData.cs
+    │   ├── SiteIdentifier.cs
+    │   ├── SiteManager.cs
+    │   ├── SiteState.cs
+    │   ├── SpawnedItemRecord.cs
+    │   ├── TransitRoute.cs
+    │   └── WorldState.cs
     ├── Temp/
     │   ├── AnalysisSandbox.cs
     │   └── TestPickupDisplay.cs
     └── UI/
+        ├── AudioSettingsMenu.cs
+        ├── BootMenu.cs
         ├── CandidatePanel.cs
         ├── ExaminePanel.cs
         ├── HUD.cs
         ├── InteractionPrompt.cs
         ├── InventoryUI.cs
-        └── LibraryPanel.cs
+        ├── LibraryPanel.cs
+        ├── PauseMenu.cs
+        └── SaveLoadMenu.cs
 ```
 
 ## Important Root Files
 
-- `project.godot` - Main Godot project configuration, including the main run scene and engine settings.
+- `project.godot` - Main Godot project configuration, including the main run scene (`Boot.tscn`), autoloads (`WorldFlags`, `AudioManager`, `SiteManager`, `WorldState`, `GameManager`), `application/config/version`, `application/config/auto_accept_quit`, the `toggle_pause` input action, and engine settings.
+- `default_bus_layout.tres` - Project-wide audio buses (`Master`, `Music`, `Ambience`, `SFX`). Godot loads this automatically from the project root.
 - `README.md` - Setup instructions, controls, and a high-level repository overview.
 - `LICENSE` - Repository license information.
 
@@ -131,7 +188,8 @@ temple_delve/
 
 ## Important Scenes
 
-- `Scenes/Sandbox.tscn` - Current main playable sandbox scene.
+- `Scenes/Boot.tscn` - Main menu (Continue / New Game / Load / Quit); project run entry scene.
+- `Scenes/Sandbox.tscn` - Playable sandbox site scene (reachable after New Game or Load).
 - `Scenes/AnalysisSandbox.tscn` - Sandbox focused on analysis and translation workflows.
 - `Scenes/Player.tscn` - Player scene containing movement, camera, and state-driven behavior.
 - `Scenes/Translator.tscn` - Translation interface scene.
@@ -146,10 +204,35 @@ temple_delve/
 - `Scenes/UI/Inscription.tscn` - UI component for displaying inscriptions.
 - `Scenes/UI/Token.tscn` - UI component for rendering language tokens.
 - `Scenes/Objects/Book1.tscn` - World object scene for a book prop.
+- `Scenes/Objects/DroppedPickup.tscn` - Minimal pickup root used when spawning inventory drops and revisiting sites.
 - `Scenes/Objects/OpenBook1.tscn` - World object scene for an open book prop.
 - `Scenes/Objects/Table1.tscn` - World object scene for a table prop.
+- `Scenes/Audio/AudioManager.tscn` - Autoload: buses, music/ambience players, references `Data/Audio/AudioStateLibrary.tres` and `DefaultAudioSettings.tres`.
+- `Scenes/UI/AudioSettingsMenu.tscn` - Standalone panel to tune volumes, exercise states, test pooled SFX (generated beep), and save volumes to disk.
+- `Scenes/Core/GameManager.tscn` - Autoload: sessions, save/load orchestration, auto-save, pause menu, quit-save when the window closes (`auto_accept_quit` off).
+- `Scenes/Core/WorldFlags.tscn` - Autoload: cross-run flag/property bag snapshots included in saves.
+- `Scenes/World/SiteManager.tscn` - Autoload scene for region travel and current site tracking.
+- `Scenes/World/WorldState.tscn` - Autoload scene for per-site object persistence and dropped-item records.
+- `Scenes/UI/PauseMenu.tscn` - In-game pause overlay (Save / Load / Main Menu / Quit).
+- `Scenes/UI/SaveLoadMenu.tscn` - Slot list for manual save and load.
 
 ## Important Scripts
+
+### Audio
+
+- `Scripts/Audio/AudioManager.cs` - Autoload: state-driven music/ambience (from `AudioStateLibrary`), bus volumes (`AudioSettingsResource`, persisted to `user://audio_settings.tres` on exit or via test UI), pooled SFX (`PlaySfx`), and post-`Play()` validation to catch silent playback.
+- `Scripts/Audio/AudioStateConfig.cs` / `AudioStateLibrary.cs` - Resource types mapping `AudioState` to streams and per-state dB targets (`Data/Audio/*.tres`).
+- `Scripts/Audio/AudioSettingsResource.cs` - Default and user volume snapshot for the four buses.
+- `Scripts/Audio/AudioBusName.cs` / `AudioState.cs` - Bus name constants and state enum.
+
+### Core (save/session)
+
+- `Scripts/Core/SaveSystem.cs` - JSON save I/O under `user://saves/` (atomic writes; main thread resolves paths with `EnsureSaveDirectoryExists` / `SerializeToJson`; worker threads only call `WriteAtomic` with absolute paths and `System.IO`).
+- `Scripts/Core/SaveData.cs` - Root save document; `TryValidateForLoad` enforces exact schema version and required sections before applying a load.
+- `Scripts/Core/SaveMetadata.cs` - Sidecar metadata for slot rows; `GameManager` cross-checks metadata schema version against the save body when both exist.
+- `Scripts/Core/GameManager.cs` - Session lifecycle, threaded manual/auto saves, `LoadGame` validation, pause toggle (`toggle_pause`), and `NotificationWMCloseRequest` quit-save path.
+- `Scripts/Core/WorldFlags.cs` - Serializable world flags for `SaveData.Flags`.
+- Other `Scripts/Core/*Save.cs` and `PropertyBagEntry.cs` - DTOs for JSON persistence.
 
 ### Player
 
@@ -172,6 +255,16 @@ temple_delve/
 - `Scripts/Player/States/BalancingState.cs` - Balance-focused traversal state.
 - `Scripts/Player/States/ExaminingState.cs` - State used while examining world objects.
 - `Scripts/Player/States/InventoryState.cs` - State used while inventory UI is active.
+
+### World and travel
+
+- `Scripts/World/SiteManager.cs` - Region map, travel validation, transit flow, and `TravelStarted` / `TravelCompleted` signals.
+- `Scripts/World/SiteIdentifier.cs` - Declares the active site id in each site scene and notifies `WorldState` after load.
+- `Scripts/World/WorldState.cs` - Per-site snapshots, removal flags, and respawn of dropped pickups across visits.
+- `Scripts/World/PersistentObject.cs` - Optional component on a `Node3D` root to opt into persistence (transform, property bag, removal).
+- `Scripts/World/SiteState.cs` - Runtime aggregate of `ObjectStateRecord` and `SpawnedItemRecord` entries for one site.
+- `Scripts/World/ObjectStateRecord.cs` - Resource describing one persisted scene object snapshot.
+- `Scripts/World/SpawnedItemRecord.cs` - Resource describing one player-dropped pickup for respawn.
 
 ### Interaction and Inventory
 
@@ -202,6 +295,9 @@ temple_delve/
 
 ### User Interface
 
+- `Scripts/UI/BootMenu.cs` - Boot scene root: wires main menu buttons to `GameManager`.
+- `Scripts/UI/PauseMenu.cs` - Pause overlay; pauses the scene tree and opens `SaveLoadMenu` for save or load.
+- `Scripts/UI/SaveLoadMenu.cs` - Per-slot save/load/delete UI driven by `SaveSystem` metadata.
 - `Scripts/UI/HUD.cs` - Main HUD behavior and wiring.
 - `Scripts/UI/InteractionPrompt.cs` - Prompt shown when the player can interact.
 - `Scripts/UI/InventoryUI.cs` - Inventory screen behavior.
@@ -218,5 +314,6 @@ temple_delve/
 
 ## Notes
 
+- Assign `MusicTrack` / `AmbienceTrack` on `Data/Audio/ExploreState.tres` and `Data/Audio/MenuState.tres` when you add music and ambience assets; until then those states remain silent on those channels while still validating buses and players.
 - `Scripts/Temp/` currently contains temporary or experimental scripts and is not part of the core structure documented above.
 - Generated engine/editor files under `.godot/` are intentionally omitted from this overview.

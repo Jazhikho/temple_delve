@@ -35,6 +35,9 @@ public partial class PlayerController : CharacterBody3D
 	public float Gravity { get; private set; }
 
 	public PlayerInventory Inventory { get; private set; }
+
+	public PlayerScanLibrary ScanLibrary { get; private set; }
+
 	public InteractionManager Interaction { get; private set; }
 
 	public Vector3 AirMomentum;
@@ -49,6 +52,7 @@ public partial class PlayerController : CharacterBody3D
 		Stamina = GetNode<PlayerStamina>("Stamina");
 		Camera = GetNode<PlayerCamera>("CameraRoot");
 		Inventory = GetNode<PlayerInventory>("Inventory");
+		ScanLibrary = GetNodeOrNull<PlayerScanLibrary>("ScanLibrary");
 		Interaction = GetNode<InteractionManager>("InteractionManager");
 		WallCheck = GetNode<RayCast3D>("WallCheck");
 		LedgeCheck = GetNode<RayCast3D>("LedgeCheck");
@@ -99,6 +103,56 @@ public partial class PlayerController : CharacterBody3D
 	}
 
 	/// <summary>
+	/// Captures a full player snapshot for persistence.
+	/// </summary>
+	/// <returns>Serializable player state.</returns>
+	public PlayerSaveData CaptureSaveState()
+	{
+		PlayerSaveData data = new PlayerSaveData();
+		data.Position = new Vec3Save(GlobalPosition);
+		data.RotationDegrees = new Vec3Save(RotationDegrees);
+		data.StaminaCurrent = Stamina.Current;
+		data.StaminaCurrentMax = Stamina.CurrentMax;
+		data.Inventory = Inventory.CaptureSaveState();
+
+		if (ScanLibrary != null)
+		{
+			data.Scans = ScanLibrary.CaptureSaveState();
+		}
+
+		return data;
+	}
+
+	/// <summary>
+	/// Applies a saved snapshot and resets motion to a safe grounded state.
+	/// </summary>
+	/// <param name="data">Player snapshot from disk.</param>
+	public void ApplySaveState(PlayerSaveData data)
+	{
+		if (data == null)
+		{
+			return;
+		}
+
+		Stamina.ApplySaveState(data.StaminaCurrent, data.StaminaCurrentMax);
+		Inventory.ApplySaveState(data.Inventory);
+
+		if (ScanLibrary != null)
+		{
+			ScanLibrary.ApplySaveState(data.Scans);
+		}
+
+		Velocity = Vector3.Zero;
+		AirMomentum = Vector3.Zero;
+
+		GlobalPosition = data.Position.ToVector3();
+		Vector3 savedEuler = data.RotationDegrees.ToVector3();
+		RotationDegrees = new Vector3(0f, savedEuler.Y, 0f);
+
+		ChangeState("Grounded");
+	}
+
+	/// <summary>
 	/// Spawns a pickup in the world in front of the player (e.g. after dropping from inventory UI).
 	/// </summary>
 	/// <param name="data">Item definition for the world pickup.</param>
@@ -118,36 +172,22 @@ public partial class PlayerController : CharacterBody3D
 			return;
 		}
 
-		Node3D dropRoot = new Node3D();
-		dropRoot.Name = "Dropped_" + data.Id;
+		WorldState worldState = GetNodeOrNull<WorldState>("/root/WorldState");
+		SiteManager siteManager = GetNodeOrNull<SiteManager>("/root/SiteManager");
+		if (worldState == null || siteManager == null)
+		{
+			GD.PushError("PlayerController.DropItem: WorldState or SiteManager autoload is missing.");
+			return;
+		}
 
-		MeshInstance3D meshInstance = new MeshInstance3D();
-		StandardMaterial3D material = new StandardMaterial3D();
-		uint hash = (uint)data.Id.GetHashCode();
-		float hue = (hash % 360) / 360f;
-		material.AlbedoColor = Color.FromHsv(hue, 0.45f, 0.7f);
-
-		float visualX = data.GridWidth * 0.1f;
-		float visualY = Mathf.Max(data.GridHeight, data.GridWidth) * 0.05f;
-		float visualZ = data.GridHeight * 0.1f;
-		BoxMesh boxMesh = new BoxMesh();
-		boxMesh.Size = new Vector3(visualX, visualY, visualZ);
-		boxMesh.Material = material;
-		meshInstance.Mesh = boxMesh;
-		meshInstance.Position = new Vector3(0f, visualY * 0.5f, 0f);
-		dropRoot.AddChild(meshInstance);
-
-		PickupItem pickup = new PickupItem();
-		pickup.Data = data;
-		pickup.Quantity = quantity;
-		pickup.RemoveParentOnPickup = true;
-
-		CollisionShape3D interactShape = new CollisionShape3D();
-		SphereShape3D sphere = new SphereShape3D();
-		sphere.Radius = 0.8f;
-		interactShape.Shape = sphere;
-		pickup.AddChild(interactShape);
-		dropRoot.AddChild(pickup);
+		string siteId = siteManager.CurrentSiteId;
+		if (string.IsNullOrEmpty(siteId))
+		{
+			GD.PushError(
+				"PlayerController.DropItem: CurrentSiteId is empty. "
+				+ "Add a SiteIdentifier to this scene or travel from a mapped site.");
+			return;
+		}
 
 		Vector3 forward = -GlobalTransform.Basis.Z;
 		forward.Y = 0f;
@@ -160,8 +200,19 @@ public partial class PlayerController : CharacterBody3D
 			forward = Vector3.Forward;
 		}
 
-		dropRoot.GlobalPosition = GlobalPosition + forward * 1.5f;
-		currentScene.AddChild(dropRoot);
+		Vector3 dropPosition = GlobalPosition + forward * 1.5f;
+		Vector3 rotationDegrees = new Vector3(0f, RotationDegrees.Y, 0f);
+		Node3D spawned = worldState.SpawnDroppedItemLive(
+			siteId,
+			data,
+			quantity,
+			dropPosition,
+			rotationDegrees,
+			currentScene);
+		if (spawned == null)
+		{
+			GD.PushError("PlayerController.DropItem: WorldState failed to spawn dropped pickup.");
+		}
 	}
 
 	// ── Shared queries ────────────────────────────────────

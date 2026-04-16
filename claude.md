@@ -41,6 +41,7 @@ Agents must follow this sequence unless the user explicitly requests otherwise:
 
 ## 4) Engine-First Rules (Godot)
 
+- **Engine version freeze:** Target **Godot 4.6 .NET** for this project. Engine upgrades are allowed only when they do **not** break the game (startup, save/load, core gameplay loops, or tooling). Any proposed upgrade must be tested against a current project build and rejected or rolled back if it introduces regressions.
 - Use Input Map actions; do not hard-code keycodes.
 - Configure collision layers/masks, rendering/environment, animation transitions, and similar systems in editor settings/scenes when possible.
 - Use Resources (`.tres` / `.res`) for tunables, registries, and shared data.

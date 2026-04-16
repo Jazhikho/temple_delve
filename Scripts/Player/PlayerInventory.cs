@@ -234,6 +234,86 @@ public partial class PlayerInventory : Node
         return placed;
     }
 
+    /// <summary>
+    /// Serializes every placement to a save-friendly list.
+    /// </summary>
+    /// <returns>List of inventory entries for SaveData.</returns>
+    public System.Collections.Generic.List<InventoryItemSave> CaptureSaveState()
+    {
+        System.Collections.Generic.List<InventoryItemSave> result =
+            new System.Collections.Generic.List<InventoryItemSave>();
+
+        foreach (PlacedItem item in _items)
+        {
+            string resourcePath = item.Data.ResourcePath;
+            if (string.IsNullOrEmpty(resourcePath))
+            {
+                GD.PrintErr("PlayerInventory.CaptureSaveState: Item '"
+                    + item.Data.Id + "' has no ResourcePath; skipping.");
+                continue;
+            }
+
+            InventoryItemSave save = new InventoryItemSave();
+            save.ItemDataPath = resourcePath;
+            save.GridX = item.GridX;
+            save.GridY = item.GridY;
+            save.Quantity = item.Quantity;
+            result.Add(save);
+        }
+
+        return result;
+    }
+
+    /// <summary>
+    /// Replaces all placements with saved entries, keeping exact grid coordinates.
+    /// </summary>
+    /// <param name="saveItems">Serialized placements from disk.</param>
+    public void ApplySaveState(System.Collections.Generic.List<InventoryItemSave> saveItems)
+    {
+        _items.Clear();
+        _grid = new PlacedItem[GridColumns, GridRows];
+
+        if (saveItems != null)
+        {
+            foreach (InventoryItemSave saveItem in saveItems)
+            {
+                ItemData data = GD.Load<ItemData>(saveItem.ItemDataPath);
+                if (data == null)
+                {
+                    GD.PrintErr("PlayerInventory.ApplySaveState: Failed to load ItemData from '"
+                        + saveItem.ItemDataPath + "'. Skipping.");
+                    continue;
+                }
+
+                bool outOfRange =
+                    saveItem.GridX < 0
+                    || saveItem.GridY < 0
+                    || saveItem.GridX + data.GridWidth > GridColumns
+                    || saveItem.GridY + data.GridHeight > GridRows;
+
+                if (outOfRange)
+                {
+                    GD.PrintErr("PlayerInventory.ApplySaveState: Saved position ("
+                        + saveItem.GridX + "," + saveItem.GridY + ") for '" + data.Id
+                        + "' is out of range. Skipping.");
+                    continue;
+                }
+
+                PlacedItem placed = new PlacedItem();
+                placed.Data = data;
+                placed.GridX = saveItem.GridX;
+                placed.GridY = saveItem.GridY;
+                placed.Quantity = saveItem.Quantity;
+                _items.Add(placed);
+                OccupyCells(placed);
+            }
+        }
+
+        RecalculateWeight();
+        EmitSignal(SignalName.Changed);
+        EmitSignal(SignalName.WeightChanged, TotalWeight, WeightLimit);
+    }
+
     // ── Private: cell bookkeeping ─────────────────────────
 
     private void OccupyCells(PlacedItem placed)

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="AudioStateConfig" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Audio/AudioStateConfig.cs" id="1_cfg"]
+
+[resource]
+script = ExtResource("1_cfg")
+StateLabel = "Explore"
+MusicVolumeDb = -4.0
+AmbienceVolumeDb = -8.0

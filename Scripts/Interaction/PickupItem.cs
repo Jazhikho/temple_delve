@@ -42,6 +42,12 @@ public partial class PickupItem : WorldObject
 
 		player.Interaction.Purge(this);
 
+		PersistentObject persistentObject = FindPersistentObjectOnPickupRoot();
+		if (persistentObject != null)
+		{
+			persistentObject.MarkRemoved();
+		}
+
 		if (RemoveParentOnPickup)
 		{
 			GetParent().QueueFree();
@@ -50,5 +56,28 @@ public partial class PickupItem : WorldObject
 		{
 			QueueFree();
 		}
+	}
+
+	/// <summary>
+	/// Finds a PersistentObject sibling under the same world root as this pickup.
+	/// </summary>
+	/// <returns>The component, or null when the scene has no persistence marker.</returns>
+	private PersistentObject FindPersistentObjectOnPickupRoot()
+	{
+		Node parent = GetParent();
+		if (parent == null)
+		{
+			return null;
+		}
+
+		foreach (Node child in parent.GetChildren())
+		{
+			if (child is PersistentObject persistentObject)
+			{
+				return persistentObject;
+			}
+		}
+
+		return null;
 	}
 }

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="AudioSettingsResource" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://Scripts/Audio/AudioSettingsResource.cs" id="1_set"]
+
+[resource]
+script = ExtResource("1_set")
+MasterVolumeLinear = 1.0
+MusicVolumeLinear = 0.8
+AmbienceVolumeLinear = 0.8
+SfxVolumeLinear = 0.9

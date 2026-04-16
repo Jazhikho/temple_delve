@@ -4,9 +4,9 @@
 
 ## Project snapshot
 
-**Genre** is single-player 3D exploration, archaeological mystery, and language-driven deduction. **Player character** is Tera, a graduate student and field researcher. **Technology** is Godot 4.6 .NET, desktop-first with Windows as the primary target. **Visual target** is high-quality AA-style presentation: strong materials, atmospheric lighting, authored ruins, and disciplined scope. **Core promise** is to translate a suppressed language, reconstruct a buried history, and uncover why the present war is repeating the past.
+**Genre** is single-player 3D exploration, archaeological mystery, and language-driven deduction. **Player character** is Tera, a graduate student and field researcher. **Technology** is Godot 4.6 .NET, desktop-first with Windows as the primary target. **Visual target** is high-quality AA-style presentation: strong materials, atmospheric lighting, authored ruins, and disciplined scope. **Core promise** is to learn how to read a ruined civilization whose memory survives in transformed religious and cultural forms among the living—through translation, interpretation, and material reading—while the danger of Tera’s work is existential, devotional, communal, and interpretive as much as it is territorial.
 
-Design intent: build a visually impressive but scope-conscious game around authored ruins, contextual translation, and a politically charged historical mystery. The production target is not AAA scale: a premium-feeling indie project that wins through craft, atmosphere, and systemic coherence rather than sheer volume.
+Design intent: build a visually impressive but scope-conscious game around authored ruins, contextual translation, and interpretive stakes that complicate both official scholarship and living sacred narrative—not a colonizer’s lecture, but a game about continuity, compression, and ethical disclosure. The production target is not AAA scale: a premium-feeling indie project that wins through craft, atmosphere, and systemic coherence rather than sheer volume.
 
 This draft follows a classic long-form GDD outline (section order and depth inspired by traditional PC game design documents) narrowed to a modern single-player exploration game.
 
@@ -16,6 +16,8 @@ This draft follows a classic long-form GDD outline (section order and depth insp
 - [Design history](#design-history)
 - [Game overview](#game-overview)
   - [Philosophy](#philosophy)
+  - [High concept](#high-concept)
+  - [Player fantasy](#player-fantasy)
   - [Common questions](#common-questions)
 - [Feature set](#feature-set)
   - [General features](#general-features)
@@ -25,8 +27,10 @@ This draft follows a classic long-form GDD outline (section order and depth insp
 - [The game world](#the-game-world)
   - [Overview](#overview)
   - [World Feature 1: A colony built on selective memory](#world-feature-1-a-colony-built-on-selective-memory)
-  - [World Feature 2: War as a present-day pressure system](#world-feature-2-war-as-a-present-day-pressure-system)
+  - [War and social instability](#war-and-social-instability)
   - [World Feature 3: One coherent region, several major sites](#world-feature-3-one-coherent-region-several-major-sites)
+  - [Historical background](#historical-background)
+  - [Religious and cultural stakes](#religious-and-cultural-stakes)
 - [The physical world](#the-physical-world)
   - [Overview](#overview-1)
   - [Key locations](#key-locations)
@@ -65,6 +69,7 @@ This draft follows a classic long-form GDD outline (section order and depth insp
   - [Overview](#overview-8)
   - [Exploration HUD](#exploration-hud)
   - [Journal, lexicon, and evidence screens](#journal-lexicon-and-evidence-screens)
+  - [Workstation and research modules](#workstation-and-research-modules)
 - [Tools and defensive options](#tools-and-defensive-options)
   - [Overview](#overview-9)
 - [Musical scores and sound effects](#musical-scores-and-sound-effects)
@@ -77,6 +82,9 @@ This draft follows a classic long-form GDD outline (section order and depth insp
   - [Core loop](#core-loop)
   - [Progression model](#progression-model)
 - [Story](#story)
+  - [Premise and narrative frame](#premise-and-narrative-frame)
+  - [Narrative arc](#narrative-arc)
+  - [Core myth / sacred narrative placeholder](#core-myth--sacred-narrative-placeholder)
 - [Hours of gameplay](#hours-of-gameplay)
 - [Victory conditions](#victory-conditions)
 - [Multiplayer](#multiplayer)
@@ -92,6 +100,7 @@ This draft follows a classic long-form GDD outline (section order and depth insp
   - [Debug and validation](#debug-and-validation)
 - [Production and risk](#production-and-risk)
   - [Overview](#overview-14)
+  - [Non-goals](#non-goals)
   - [Open design threads](#open-design-threads)
 - [Appendix A: Site progression](#appendix-a-site-progression)
 - [Appendix B: Objects](#appendix-b-objects)
@@ -104,19 +113,52 @@ This draft follows a classic long-form GDD outline (section order and depth insp
 
 # Design history
 
-This document translates the project from a strong thematic pitch into a production-facing design. The current version consolidates the project pillars, Avalon colonial history, the assimilation-and-rewriting premise, the archaeological site ladder, and technical assumptions needed to keep the game visually strong without a death-march scope.
+This document translates the project from a strong thematic pitch into a production-facing design. The current version consolidates the project pillars, Avalon colonial history, the assimilation-and-rewriting premise, **interpretive and religious-cultural stakes**, the archaeological site ladder (ancient function versus living meaning), and technical assumptions needed to keep the game visually strong without a death-march scope.
 
-**Document versions:** **1.00** (current draft) is the first complete GDD: pillars, story frame, site progression, translation systems, and a realistic Godot 4.6 .NET production plan. **1.10** (planned) follows vertical-slice review—tighten traversal verbs, formalize translation UI, decide final site count, and cut anything not proven in the slice. **2.00** (planned) is the content-complete production draft: final narrative beats, authored lexicon spec, asset list, full UI flows, and milestone budgets.
+**Document versions:** **1.00** was the first complete GDD: pillars, story frame, site progression, translation systems, and a realistic Godot 4.6 .NET production plan. **1.01** (current draft) revises the narrative frame toward interpretive, devotional, and communal stakes; reframes the war as pressure amplifier; updates site philosophy, institute role, artifact inspection, workstation scope, non-goals, and victory logic accordingly. **1.10** (planned) follows vertical-slice review—tighten traversal verbs, formalize translation UI, decide final site count, and cut anything not proven in the slice. **2.00** (planned) is the content-complete production draft: final narrative beats, authored lexicon spec, asset list, full UI flows, and milestone budgets.
 
 # Game overview
 
 ## Philosophy
 
-**Translation is gameplay.** The player does not solve puzzles and then read lore as a reward. Reading, mistranslating, revising, and contextualizing are the central verbs of progression. **The past is politically alive.** Ancient sites matter because their records bear directly on the present war, territorial legitimacy, and the colony’s founding myths. **High fidelity through disciplined scope** means good graphics, strong atmosphere, and authored spaces within a controlled footprint: one hub, a small number of major sites, and no combat-heavy feature sprawl.
+Internal design rule: **Tera is not uncovering that the living tradition is fake. She is uncovering how a real tradition survived by changing.**
+
+**Pillars**
+
+- **Translation is gameplay.** What the player believes the language means changes what can be read, inferred, and acted upon.
+- **Context over flashcards.** Meaning emerges from architecture, imagery, ritual use, object placement, repetition, and comparison across sites.
+- **Exploration pays off.** Returning to earlier spaces with new knowledge reveals new meanings, not just new collectibles.
+- **The past survives in altered form.** Living beliefs, rituals, and identities preserve continuity with the ancient world, but in compressed, transformed, and sometimes mistranslated ways.
+- **Truth can wound.** Historical accuracy is not automatically liberating. Tera’s discoveries may threaten fragile identities, sacred narratives, and the people who rely on them.
+
+**High fidelity through disciplined scope** means good graphics, strong atmosphere, and authored spaces within a controlled footprint: one hub, a small number of major sites, and no combat-heavy feature sprawl.
+
+## High concept
+
+This is a game about learning how to read a ruined civilization whose memory survives in transformed religious and cultural forms among the living. Tera begins as a graduate student investigating an ancient site tradition believed to belong to a dead or culturally severed human civilization. As her work deepens, she discovers that the descendants’ present understanding of themselves, their sacred places, and their inherited traditions preserves real continuity with the ancient world, but in altered, compressed, and historically distorted form. Translation becomes not only a scholarly tool, but a dangerous act of reinterpretation.
+
+## Player fantasy
+
+- **Archaeologist-detective.** Curiosity, interpretation, and material reasoning matter more than combat skill.
+- **Growing literacy.** The world becomes more intelligible as Tera learns how language, objects, and spaces relate.
+- **Interpreter of dangerous continuity.** Tera is not simply uncovering a dead past, but the hidden relationship between ancient history and living tradition.
+- **Scholar under ethical pressure.** The player must decide how to handle truths that may destabilize the communities most closely connected to them.
 
 ## Common questions
 
-**What is the game?** Temple Delve is a single-player 3D archaeological exploration game about translating a suppressed language, reconstructing a buried human history, and learning why that history still matters during a present-day war. **Why create it?** The design targets a fantasy rarely served well: being an archaeologist-detective whose interpretation of the past materially changes what can be understood and done in the present. **Where does it take place?** On an Avalon colony world whose official history claims a native human branch dwindled and vanished, when in fact it was assimilated, renamed, and written over across roughly the last two centuries. **What do I control?** Tera, a grad student with field mobility, research tools, a neglected institute archive, and just enough institutional standing to get into trouble. **How many characters?** One fixed protagonist; expression comes from investigation style, translation choices, optional evidence gathering, and how politically sensitive discoveries are handled. **What is the main focus?** Exploration, close inspection, hypothesis building, journal work, contextual translation, site-to-site historical reconstruction, and deciding what truth can safely be made public. **What is different?** Many archaeological games flatten language into collectibles or history into loot; here, mistranslation, archival bias, and living political consequence are the core of play.
+**What is the game?** The player is Tera, a graduate student working out of a neglected Avalon institute during a time of regional instability and war. She explores monumental ruins tied to an ancient human civilization and gradually constructs a working translation of its language through environmental context, artifact inspection, and archival reconstruction. What begins as archaeological research becomes culturally dangerous when Tera discovers that the living descendants’ religious and communal narratives preserve real continuity with the ruins, but not in the form they believe. The game is a 3D archaeological exploration game where translation, interpretation, and close material reading drive progression.
+
+**Why create it?** The design targets a fantasy rarely served well: being an archaeologist-detective whose interpretation of the past materially changes what can be understood and done in the present—especially when “truth” cuts across devotional, communal, and interpretive life rather than only maps and borders.
+
+**Where does it take place?** On an Avalon colony world where official scholarship long treated the monumental past as culturally severed from living populations, even as ritual language, sacred geography, taboo, and domestic custom preserved partial continuity beneath misclassification and colonial reinterpretation.
+
+**What do I control?** Tera, a grad student with field mobility, research tools, a neglected institute archive, and just enough institutional standing to get into trouble.
+
+**How many characters?** One fixed protagonist; expression comes from investigation style, translation choices, optional evidence gathering, and how ethically and communally sensitive discoveries are framed and disclosed.
+
+**What is the main focus?** Exploration, close inspection, hypothesis building, journal work, contextual translation, site-to-site historical reconstruction, ritual and oral comparison at the workstation, and deciding what can responsibly be said, to whom, and when.
+
+**What is different?** Many archaeological games flatten language into collectibles or history into loot; here, mistranslation, archival bias, artifact transformation over time, and the interpretive danger of continuity—not simple faction “gotchas”—are the core of play.
 
 # Feature set
 
@@ -125,7 +167,7 @@ This document translates the project from a strong thematic pitch into a product
 - Authored 3D temple and ruin spaces with strong architectural identity and readable environmental storytelling.
 - A contextual translation system built around speculation, confidence, revision, and cross-site comparison.
 - Institute hub loop for archive review, lexicon work, artifact comparison, and new lead generation.
-- A historical mystery tied directly to present-day wartime politics rather than isolated ancient lore.
+- A historical and interpretive mystery tied to living religious and communal narrative, with wartime politics as a pressure amplifier rather than the sole axis of stakes.
 - A visually ambitious but tightly scoped art plan using modular kits, decals, trim sheets, hero props, and authored lighting.
 - Desktop-first Godot 4.6 .NET production with room for later controller and accessibility expansion.
 
@@ -142,27 +184,39 @@ No player-facing world editor is planned. Internal production tools matter, thou
 - Explore site spaces on foot using climbing, balancing, squeezing, jumping, and close-inspection positioning.
 - Record text, objects, iconography, and spatial relationships in a research journal.
 - Form and revise translation hypotheses with confidence states: unknown, speculative, likely, confirmed, contested.
-- Return to earlier spaces with new knowledge and uncover functions, instructions, warnings, and political meaning missed before.
+- Return to earlier spaces with new knowledge and uncover functions, instructions, warnings, and interpretive or communal meaning missed before.
 - Manage light logistical pressure from travel, access, and wartime conditions without turning the game into a survival spreadsheet.
-- Decide what evidence to publish, whom to trust, and when recovering truth may heal or inflame the colony’s conflict.
+- Decide what evidence to publish, whom to trust, and when recovering truth may clarify the past while destabilizing fragile present-day meaning.
 
 # The game world
 
 ## Overview
 
-The game takes place on an Avalon colony world whose official civic identity is Terran and modern, but whose landscapes, place names, and ruins preserve the memory of a native human branch that was not fully extinguished so much as absorbed and administratively erased. The world should feel lived in, politically strained, and historically layered. The player is not wandering a fantasy vacuum. Every site exists in relation to roads, settlements, checkpoint logic, archive policy, or local memory.
+The game takes place on an Avalon colony world whose official civic identity is Terran and modern, but whose landscapes, place names, ruins, ritual speech, and sacred geography preserve layered memory of a long-standing human population that scholarship misclassified as severed from the monumental past. The world should feel lived in, politically strained, devotionally charged, and historically layered. The player is not wandering a fantasy vacuum. Every site exists in relation to roads, settlements, checkpoint logic, archive policy, oral fragments, and living communal memory.
 
 ## World Feature 1: A colony built on selective memory
 
-Avalon settlement arrived during a late period of strain for the native population. Through treaties, schooling, custodial governance, and selective preservation, colonists gradually reclassified a living people as a fading precursor culture. This lets every ruin serve two roles at once: ancient space and evidence scene.
+Avalon settlement arrived during a late period of strain for the native population. Through treaties, schooling, custodial governance, and selective preservation, colonists gradually reclassified a living people as disconnected from the monumental past. Scholarship and administration framed ritual and oral material as folklore or spiritual decoration rather than historical continuity. This lets every ruin serve multiple roles at once: ancient space, evidence scene, **living sacred geography**, and contested interpretive object.
 
-## World Feature 2: War as a present-day pressure system
+## War and social instability
 
-The war is not decorative ambience. It disrupts travel, scrambles priorities, militarizes certain zones, and makes historical findings politically dangerous. It should begin as background friction and become one of the main reasons Tera’s work matters.
+The broader war serves as an amplifier of identity pressure rather than the game’s primary axis of conflict. It disrupts travel, weakens institutions, and heightens the stakes of belonging, sacred heritage, and communal narrative. In a time of instability, people cling harder to stories about who they are and where they came from. Tera’s discoveries become more dangerous in this atmosphere not because they directly decide the war, but because they threaten the religious and cultural frameworks through which people endure it.
 
 ## World Feature 3: One coherent region, several major sites
 
 Rather than a giant open world, the game uses one coherent region with an institute hub, connective travel corridors, nearby settlements, and a limited set of major archaeological destinations. This keeps the world dense, readable, and art-feasible.
+
+## Historical background
+
+The archaeological sites Tera studies belong to a long-standing human population native to the planet, one later treated by Avalon scholarship as culturally severed from the living populations encountered during colonization. By the time Avalon arrived roughly two centuries before the present, this population was reduced, regionally fragmented, and no longer maintained the full monumental tradition publicly. Their everyday speech had diverged from the older inscriptional register, and much continuity survived only through ritual language, place-memory, oral fragments, taboo, and domestic custom.
+
+Avalon scholars interpreted the surviving communities as a diminished remnant with little meaningful claim to the monumental past. Over time, colonial schooling, administrative renaming, and institutional scholarship hardened that interpretation. Living continuity was not wholly erased, but it was misclassified, compressed, and filtered through both survival and colonial control.
+
+## Religious and cultural stakes
+
+The central pressure in Temple Delve is not merely political disclosure, but interpretive disruption. Tera’s findings challenge the stories that descendant communities tell about their own origins, sacred obligations, ritual language, and relationship to the ruins. Present beliefs preserve genuine continuity with the ancient civilization, but not always in historically transparent form. Some sacred distinctions may be later reinterpretations. Some ritual language may have shifted in meaning under assimilation. Some sites understood as purely spiritual may once have held civic, funerary, or legal roles later compressed into religious memory.
+
+The game should treat this carefully. The living tradition is not to be framed as empty superstition awaiting correction. Rather, it is a meaningful survival structure that contains truth, loss, compression, and adaptation. Tera’s discoveries are dangerous because they may clarify the past while destabilizing the present.
 
 # The physical world
 
@@ -172,7 +226,19 @@ The physical world is designed for on-foot interpretation. Verticality matters b
 
 ## Key locations
 
-**The Institute** is the hub for archive review, lexicon work, object comparison, and mission planning. Visually it should feel dusty but beautiful: stacks, micro-archives, half-functioning terminals, improvised research benches, and older colony architecture. **Contact Shrine / Memorial Court** is the first major site: it teaches language patterning, ritual repetition, and the first strong hint that official history is wrong. Read as stonework and alloy additions, with later colonial interventions visible on older sacred geometry. **Administrative Terrace** reveals civic records, offices, maps, and terms that were later mistranslated as primitive titles. Visually, layered public architecture with plaques, reliefs, archive niches, and processional routes. **Frontier Watch Complex** connects ancient conflict management and logistics to present-day military anxieties: defensive lines, supply markings, long sight lines, weathering, damaged transit infrastructure. **School / Mission Ruins** show educational suppression, translation violence, and assimilation through curriculum and reclassification—hybrid colonial and native forms, domestic remnants, classrooms, storage, rewritten wall texts. **Late Archive Refuge** is the endgame site: strongest evidence for continuity, erasure, and the colony’s false extinction narrative, expressed as sealed chambers, layered inscriptions, preservation measures, and intimate traces of withdrawal and concealment.
+**Site design rule.** Every major site should answer: What did this place mean in the ancient world? What does it mean now to the living descendants? How and why did those meanings diverge?
+
+**The Institute** is the hub for archive review, lexicon work, object comparison, ritual and oral comparison, and mission planning. Visually it should feel dusty but beautiful: stacks, micro-archives, half-functioning terminals, improvised research benches, and older colony architecture. The institute is not only a neglected academic base, but a material remnant of the scholarly regime that helped separate living communities from their own past. Its archives preserve invaluable records, but also the assumptions of Avalon scholarship: the tendency to classify ritual as superstition, sacred geography as decorative heritage, and descendant testimony as folklore rather than historical continuity. Tera’s work depends on the institute’s resources while steadily exposing its distortions. The institute archived oral material as folklore rather than historical evidence; it preserved sacred objects as heritage while stripping them of living interpretive context; earlier scholarship may have mistranslated ritual terms into weaker spiritualized language, obscuring civic or kinship meanings; cumulatively, it helped formalize a version of tradition that was easier for Avalon to tolerate.
+
+**Site 1 — Sacred approach / memorial route (working title: Contact Shrine / Memorial Court).** Introduces the ruins as **living sacred geography**. Tera learns a present ritual understanding of the site; early evidence suggests the current story is incomplete, not wholly false. Visually: stonework and alloy additions, later colonial interventions visible on older geometry, readable as both monument and active devotion.
+
+**Site 2 — Administrative-civic site later ritualized (working title: Administrative Terrace).** Ancient function plus **living misremembered or transformed meaning**: a place once administrative and civic now read primarily through sacred idiom. Reveals that a “sacred” site may once have had legal or communal assembly functions; challenges a major cultural assumption. Layered public architecture, plaques, reliefs, archive niches, processional routes.
+
+**Site 3 — Educational or contact-era site (working title: School / Mission Ruins).** Shows how **language suppression and reinterpretation** happened; connects living ritual language to broken educational continuity. Hybrid colonial and native forms, classrooms, storage, rewritten wall texts, domestic remnants at the margins.
+
+**Site 4 — Domestic / mixed continuity site (working title: Domestic Quarter Ruins).** Survival through **household custom**, not formal public institutions; strengthens oral and material continuity. Spaces where daily practice, repair, reuse, and informal memory preserve links the archive dismissed.
+
+**Site 5 — Sealed archive / late ritual chamber (working title: Late Archive Refuge).** Brings the full weight of reinterpretation, adaptation, and colonial filtering into focus; forces Tera to confront whether disclosure is ethical. Sealed chambers, layered inscriptions, preservation measures, intimate traces of withdrawal and concealment.
 
 ## Travel
 
@@ -185,6 +251,18 @@ Each major site should feel large enough to support layered reading and return v
 ## Objects
 
 Objects are clues, not junk. Field-useful objects include tablets, domestic vessels, tagging markers, ritual implements, wall fragments, maps, school slates, seals, storage labels, memorial offerings, and colonial documentation overlays. Every class of object should earn inspection through either linguistic value, contextual value, or historical contradiction.
+
+### Artifact inspection
+
+Artifact inspection is a parallel interpretation system to translation. Through close reading of wear, repair, residue, craftsmanship, context, and comparison, Tera can reconstruct not only ancient function and chronology, but also the transformation of objects into carriers of later ritual meaning. An object’s significance may shift from civic to sacred, domestic to memorial, or administrative to taboo across time. This allows artifact interpretation to challenge both official scholarship and living assumptions about tradition.
+
+Artifacts can:
+
+- Reveal how ritual meanings changed over time.
+- Show when civic or domestic objects were later sacralized.
+- Expose continuity hidden in hybrid forms.
+- Connect present customs to misunderstood ancient functions.
+- Complicate what descendant communities believe about specific sacred practices.
 
 ## Weather
 
@@ -274,17 +352,19 @@ World layout uses a hub-and-expedition structure. The institute anchors the play
 - Travel to a site and physically explore it.
 - Document, compare, and translate inscriptions or objects.
 - Return with evidence, revise the lexicon, and reinterpret prior assumptions.
-- Trigger new access, new archival reveals, or new pressure from wartime actors.
+- Trigger new access, new archival reveals, or new pressure from people and institutions with stakes in how the past is told.
 
 ## Site ladder
 
-The site order should progress from ritual ambiguity to civic clarity to direct political danger. Early spaces teach the player how to read context. Midgame spaces force revisions of official colony history. Late spaces reveal that the extinction narrative was constructed and that descendant continuity still shapes the present war.
+The site order should progress from **present sacred reading** of the ruins toward **ancient function**, then **suppression and reinterpretation**, then **domestic survival**, then **archival and ethical confrontation**. Early spaces teach contextual reading and introduce living geography as genuinely continuous but partially opaque. Midgame spaces separate ancient civic or educational roles from later ritualized memory. Late spaces confront colonial filtering and force choices about disclosure, framing, and communal consequence—not a single proof that “borders are fake,” but a layered account of how meaning moves under pressure.
 
 # Game characters
 
 ## Overview
 
-Temple Delve is character-driven without being party-driven. Tera is the playable center; other characters matter through correspondence, field meetings, gatekeeping, archival legacy, and competing claims on evidence.
+Temple Delve is character-driven without being party-driven. Tera is the playable center; other characters matter through correspondence, field meetings, gatekeeping, archival legacy, and competing pressures on how evidence is read, framed, and disclosed.
+
+Likely NPC pressure roles (not an exhaustive cast list): **descendant ritual custodians**; **community elders or household memory-keepers**; **institute mentor tied to old scholarship**; **younger reformist descendant intellectual**; **Avalon heritage bureaucrat**; **local believer who sees Tera’s work as desecration**; **scholar who thinks Tera is overreading continuity**; **person who wants the findings public regardless of cost**.
 
 ## Creating a character
 
@@ -294,7 +374,7 @@ There is no character creator for the player avatar. Tera is a fixed protagonist
 
 There are no fantasy monsters required for the core experience. Opposition comes from unstable architecture, environmental hazards, scavengers, soldiers, bureaucratic obstruction, looters, and people who would prefer some histories remain unread. Rare wildlife or automated relic hazards are possible, but they should support setting texture, not hijack the genre.
 
-**Tera** is the playable protagonist: a graduate student whose persistence, observational skill, and willingness to question bad scholarship drive the whole game. An **institute predecessor scholar** is dead, missing, or institutionally buried; their notes form a ghostly dialogue across time and a key path to uncovering archival dishonesty. The **institute administrator / caretaker** keeps the place barely alive, acts as logistical gatekeeper, and embodies the institution’s exhausted conscience. A **wartime official / permit authority** controls access, applies pressure, and shows how quickly scholarship becomes suspicious in wartime. A **descendant community contact** embodies living continuity without collapsing into a single “true heir” figure, offering counter-memory and stakes.
+**Tera** is the playable protagonist: a graduate student whose persistence, observational skill, and willingness to question bad scholarship drive the whole game. An **institute predecessor scholar** is dead, missing, or institutionally buried; their notes form a ghostly dialogue across time and a key path to uncovering archival dishonesty. The **institute administrator / caretaker** keeps the place barely alive, acts as logistical gatekeeper, and embodies the institution’s exhausted conscience. A **wartime official / permit authority** may still control access and permits, but primarily illustrates how instability makes all narrative work more volatile—not the sole source of Tera’s peril. Casting should draw from the pressure roles listed in this section’s overview so interpretive conflict has faces and voices, not only documents.
 
 # User interface
 
@@ -309,6 +389,20 @@ Default exploration UI is minimal: interaction prompts, optional objective remin
 ## Journal, lexicon, and evidence screens
 
 The journal is the main deep interface. It contains inscription captures, object records, term hypotheses, confidence tags, unresolved questions, map notes, and cross-links to earlier finds. It must let the player navigate by site, term, object type, and narrative thread. The journal should preserve the difference between what Tera observed and what she currently believes.
+
+## Workstation and research modules
+
+The workstation (institute desk and terminals) should support ritual, oral, and cultural comparison—not only hard archive work. Capabilities should include:
+
+- Comparing ritual phrases to inscriptional phrases.
+- Mapping sacred routes to older civic or funerary geographies.
+- Reviewing archived oral fragments and folk recordings.
+- Tracing shifts in meaning between monumental register, later vernacular, and present ritual speech.
+- Comparing institute translations with descendant usage.
+
+### Oral and Ritual Analysis Module (suggested)
+
+Allows Tera to compare recorded phrases, prayers, mourning chants, place-name variants, taboo speech, and ritual formulae. The module must **not** produce automatic conclusions; it should help the player see patterns between living practice and ancient language and leave interpretive responsibility in the player’s hands.
 
 # Tools and defensive options
 
@@ -340,7 +434,7 @@ Key sound pillars: dry stone contact, fabric and gear movement, UI paper-and-dev
 
 ## Overview
 
-The single-player experience is a steadily tightening loop of exploration, archival reconstruction, translation, and political realization. The player begins with uncertainty and marginality. By the end, Tera holds evidence that could materially reshape the colony’s understanding of itself.
+The single-player experience is a steadily tightening loop of exploration, archival reconstruction, translation, and interpretive realization. The player begins with uncertainty and marginality. By the end, Tera holds evidence and readings that could reshape how living communities understand their own continuity—not as a simple “correction” of religion, but as a dangerous clarification of layered history.
 
 ## Core loop
 
@@ -348,15 +442,37 @@ The single-player experience is a steadily tightening loop of exploration, archi
 - Capture evidence and assign initial meanings.
 - Return to the institute and compare findings against old notes.
 - Revise hypotheses, unlock new lines of travel, and deepen the historical picture.
-- Deal with growing wartime scrutiny and the consequences of knowing too much.
+- Deal with growing scrutiny from institutions, devotees, scholars, and neighbors—and the consequences of knowing too much in a time when identity narratives are already under strain.
 
 ## Progression model
 
-Progression is knowledge-first. The player does not mainly gain power through damage output, inventory rarity, or crafting level. They gain power by being less wrong about the world.
+Progression is knowledge-first. The player does not mainly gain power through damage output, inventory rarity, or crafting level. They gain power by being less wrong about the world—and by seeing more clearly how ancient function, living belief, and colonial mediation have diverged.
 
 # Story
 
-Temple Delve follows Tera, a graduate student attached to a nearly forgotten institute on an Avalon colony world at war. She begins what appears to be a modest archaeological project concerning a supposedly extinct native human branch. Through a sequence of ruins and archival discoveries, she learns that extinction was the language of administration, not the plain truth. The native population was dwindling at contact, but Terran authorities consolidated control through education, reclassification, selective preservation, and historical reframing. Tera’s translations reveal that the colony’s official story, and therefore part of the current war’s ideological foundation, rests on mistranslation and erasure. The late game turns on what she does with that truth.
+## Premise and narrative frame
+
+The game takes place during a period of regional war and social instability, but the immediate pressure on Tera’s work is not primarily military or legal. It is interpretive. Tera begins by studying what official scholarship treats as the remains of an ancient human civilization with little meaningful continuity to the present. As she investigates multiple sites, she finds evidence that living descendant communities preserve real links to the ruins through ritual language, sacred geography, inherited taboo, oral fragments, and transformed cultural practice.
+
+The danger of her discoveries lies in the fact that the descendants’ current understanding of who they are is neither simply false nor simply unchanged. It is a survival structure, shaped by collapse, oral compression, assimilation, educational suppression, and colonial reinterpretation. Tera’s research threatens not only old scholarship, but living frameworks of religious meaning and communal identity.
+
+The background war sharpens these pressures by making identity, belonging, and symbolic heritage more volatile, but it is not the sole or even primary source of tension.
+
+## Narrative arc
+
+**Beginning.** Tera starts with accepted scholarship and some excitement about uncovering an ancient human civilization whose relationship to living communities appears distant or broken.
+
+**Middle.** She begins to connect inscriptions, artifacts, oral fragments, and sacred geography. Evidence suggests that living traditions preserve continuity, but in altered form. What seemed like “pure religion” or “mere folklore” starts to look like compressed history, transformed law, or ritualized memory.
+
+**Late.** Tera realizes the danger is not merely academic. Her work may unsettle core communal beliefs, sacred authority, and inherited identity structures. She must decide how to interpret, frame, and disclose what she finds.
+
+**Ending.** Endings should turn on what Tera concludes, how confidently she speaks, what she reveals, to whom, and when, and whether she treats truth as public correction, private preservation, collaborative reinterpretation, or dangerous silence.
+
+## Core myth / sacred narrative placeholder
+
+The current descendant tradition should include at least one central narrative, taboo, or sacred term that Tera’s work gradually complicates. This should not be a simple matter of proving the belief false. Instead, the game should reveal that the present form of the narrative is historically layered: preserving genuine continuity while also reflecting collapse, adaptation, and colonial reinterpretation.
+
+Examples might include: a sacred separation story that began as social fracture; a purity term that originally meant kin-bond or obligation; a pilgrimage route that once served civic or funerary functions; a silence taboo that emerged from periods of persecution or forced schooling. This gives the whole game a focal nerve.
 
 # Hours of gameplay
 
@@ -364,7 +480,9 @@ A realistic target for a premium first release is 8 to 12 hours for the main pat
 
 # Victory conditions
 
-The player “wins” by completing Tera’s core reconstruction: identifying the real nature of the native branch’s continuity, understanding the mechanics of its assimilation and historical rewriting, and making a consequential decision about publication, suppression, staged release, or entrusted transfer of evidence. The ending state should reflect not only what was found, but how responsibly and convincingly it was assembled.
+The player “wins” by completing Tera’s core interpretive arc: a working reconstruction of how ancient institutions, language registers, and material life relate to **living** ritual and communal narrative—not a tribunal on “rightful claim,” faction legitimacy, or war resolution through historical proof.
+
+Endings should emphasize **ethical disclosure**, **interpretive responsibility**, **communal consequences**, and **preservation versus exposure**. Branching or tonal outcomes can ask whether Tera becomes a corrective scholar, a careful custodian, a scandalous destabilizer, or a collaborator in a new synthesis—without treating historical accuracy as automatically liberating or reducing descendant identity to a simple ownership claim over the past.
 
 # Multiplayer
 
@@ -416,7 +534,14 @@ A debug journal and translation viewer should allow rapid testing of when terms 
 
 Scope discipline, major risks, and mitigations that do not fit neatly elsewhere.
 
-**Over-scope:** high-fidelity art and multi-site authorship can balloon quickly. Mitigate by shipping a vertical slice with one institute space and one major site before committing to the full site ladder. **UI complexity:** the journal and translation surface can overwhelm players. Prototype the journal early and prove navigation, comparison, and readability before scaling content. **Traversal drift:** movement systems can sprawl into a separate action game. Restrict verbs to those that support site readability and authored route design. **Story didacticism:** politically charged archaeology can turn preachy. Let evidence, contradiction, and character stakes lead; avoid one-note faction morality. **Engine churn:** mid-production upgrades destabilize tools. Pick a stable Godot 4.6 branch target and upgrade only behind explicit review gates.
+**Over-scope:** high-fidelity art and multi-site authorship can balloon quickly. Mitigate by shipping a vertical slice with one institute space and one major site before committing to the full site ladder. **UI complexity:** the journal and translation surface can overwhelm players. Prototype the journal early and prove navigation, comparison, and readability before scaling content. **Traversal drift:** movement systems can sprawl into a separate action game. Restrict verbs to those that support site readability and authored route design. **Story didacticism:** politically and devotionally charged archaeology can turn preachy or colonially smug. Let evidence, contradiction, and character stakes lead; avoid one-note faction morality and avoid framing living belief as only obstacle to “smart” truth. **Engine churn:** mid-production upgrades destabilize tools. Pick a stable Godot 4.6 branch target and upgrade only behind explicit review gates.
+
+## Non-goals
+
+- The game does not frame living tradition as mere superstition waiting to be corrected by scholarship.
+- The game does not present historical truth as automatically emancipatory.
+- The game does not reduce descendant identity to a simple ownership claim over the past.
+- The game does not rely on a single “gotcha” reveal that disproves religion outright.
 
 ## Open design threads
 
@@ -427,21 +552,23 @@ Scope discipline, major risks, and mitigations that do not fit neatly elsewhere.
 
 # Appendix A: Site progression
 
-Sites are ordered so language lessons, historical lessons, and present-day relevance compound.
+Sites are ordered so language lessons, historical lessons, and **ancient versus living meaning** compound. Each answers: ancient function, present meaning, divergence.
 
-**1 — Contact Shrine / Memorial Court.** Language: formulaic ritual phrasing, titles, repeated names, sacred spatial markers. History: the native branch had complex public memory practices and was not culturally primitive. Today: modern commemorative myths flatten earlier institutions.
+**1 — Sacred approach / memorial route (Contact Shrine / Memorial Court).** Language: formulaic ritual phrasing, titles, repeated names, sacred spatial markers. Ancient world: monumental approach, memorial, or processional infrastructure. Living descendants: active sacred geography and ritual reading of the route. Divergence: early hints that devotion preserves real continuity while compressing or shifting older roles—not that the living story is simply false.
 
-**2 — Administrative Terrace.** Language: civic terms, office titles, territorial markers, formal records. History: terms once translated as “tribal” were administrative and legal. Today: border and legitimacy narratives may rest on bad translations.
+**2 — Administrative-civic site later ritualized (Administrative Terrace).** Language: civic terms, office titles, formal records, assembly language. Ancient world: public administration, law, communal decision. Living descendants: site experienced primarily as holy ground or ritualized assembly memory. Divergence: civic functions ritualized or spiritually reframed; challenges a major cultural assumption without reducing it to cynicism.
 
-**3 — Frontier Watch Complex.** Language: command language, logistics markings, emergency decrees. History: ancient crisis management and frontier fracture echo the current war. Today: precedent for how civil fracture was escalated and narrated.
+**3 — Educational or contact-era site (School / Mission Ruins).** Language: hybrid texts, classroom materials, rewritten glosses, imposed vocabulary. Ancient world: training, record, or contact-era institutional language. Living descendants: broken educational continuity; ritual speech that survived outside formal schools. Divergence: shows suppression and reinterpretation as lived process, linking inscriptional register to present oral fragments.
 
-**4 — School / Mission Ruins.** Language: hybrid texts, classroom materials, rewritten glosses, imposed vocabulary. History: assimilation and educational suppression were deliberate. Today: ties cultural erasure to present identity conflict.
+**4 — Domestic / mixed continuity site (Domestic Quarter Ruins).** Language: domestic labels, repair marks, informal tags, vernacular alongside inscriptional echoes. Ancient world: household economies, maintenance, informal reuse. Living descendants: survival through custom, taboo, and home practice the archive misfiled. Divergence: strengthens oral and material continuity outside monumental spectacle.
 
-**5 — Late Archive Refuge.** Language: continuity records, private language use, concealed terms, preservation tags. History: the extinction narrative was politically produced; descendants remained. Today: shows why the war rests partly on false colonial memory.
+**5 — Sealed archive / late ritual chamber (Late Archive Refuge).** Language: continuity records, private language use, concealed terms, preservation tags, late ritual overlays. Ancient world: archive, refuge, or controlled ritual closure. Living descendants: competing claims on secrecy, sanctity, and what may be spoken. Divergence: colonial filtering and adaptation in one place; forces Tera to confront whether disclosure is ethical and how to weigh communal harm against scholarly and public imperatives.
 
 # Appendix B: Objects
 
-**Inscribed wall surfaces** are core translation content and environmental context; treat art priority as very high. **Portable tablets and slates** carry concentrated text and comparative language evidence (high). **Ritual implements** ground sacred and legal overlap (medium-high). **Archive storage items** support cross-linking evidence and chronology (medium-high). **Domestic tools and vessels** teach daily-life vocabulary and continuity clues (medium). **Colonial signage and textbooks** show rewriting and imposed meaning (high).
+**Inscribed wall surfaces** are core translation content and environmental context; treat art priority as very high. **Portable tablets and slates** carry concentrated text and comparative language evidence (high). **Ritual implements** ground sacred and legal overlap and, through wear and repair, can show **later sacralization** of older civic or domestic objects (medium-high). **Archive storage items** support cross-linking evidence and chronology (medium-high). **Domestic tools and vessels** teach daily-life vocabulary, hybrid forms, and continuity clues the institute underestimated (medium). **Colonial signage and textbooks** show rewriting and imposed meaning (high).
+
+Artifact inspection complements translation: see **Artifact inspection** under Objects in *The physical world* for the full intent—objects as timelines of meaning, not only as static “lore pickups.”
 
 # Appendix C: User interface
 
@@ -466,8 +593,8 @@ Not applicable for initial release. Storefront and platform integrations can be 
 
 ## Avalon colony historical timeline
 
-**-260 to -235:** late native decline. Population falls, major institutions weaken, and some sacred or civic sites pass from active use into memorial or custodial use. **-230 to -205:** Avalon arrival and protectorate phase; colonists map sites and mistranslate institutions through Terran categories. **-205 to -160:** assimilation phase—schooling, administrative reclassification, language suppression, and selective elite co-option accelerate; the institute is founded. **-160 to -110:** managed memory era; the official “vanishing people” narrative hardens; sites are sealed, removed, or depoliticized and dissenting scholarship is buried. **-110 to -40:** colonial order fractures; uneven development, reform, backlash, and heritage politics return; the institute declines. **-40 to present:** road to war—resource and jurisdiction crises turn heritage into a proxy battlefield; cultural restoration becomes politically explosive; Tera begins her work in the present.
+**-260 to -235:** late strain for the native population. Numbers fall, major institutions weaken, inscriptional register diverges further from everyday speech, and some sacred or civic sites pass from active public use into memorial, custodial, or compressed ritual memory. **-230 to -205:** Avalon arrival and protectorate phase; colonists map sites and mistranslate institutions through Terran categories. **-205 to -160:** assimilation phase—schooling, administrative reclassification, language suppression, and selective elite co-option accelerate; the institute is founded. **-160 to -110:** managed memory era; the official narrative of a **culturally severed or “vanished” monumental past** hardens; sites are sealed, heritage-stripped of living context, or depoliticized and dissenting scholarship is buried. **-110 to -40:** colonial order fractures; uneven development, reform, backlash, and heritage politics return; the institute declines. **-40 to present:** road to war—resource and jurisdiction crises amplify identity and heritage conflict; Tera begins her work in the present.
 
 ## Narrative throughline
 
-Tera starts by trying to finish an overlooked research problem. She ends by understanding that the scholarship itself was part of the mechanism of erasure. Her central arc is from diligent researcher to corrective witness: still a scholar, but one who can no longer pretend that translation is neutral.
+Tera starts by trying to finish an overlooked research problem framed as ancient and disconnected. She ends by understanding that the scholarship itself was part of the mechanism that **misclassified living continuity**—and that her translations and readings have devotional and communal weight, not only academic weight. Her arc moves from diligent researcher to someone who must own **interpretive responsibility**: still a scholar, but one who can no longer pretend that translation is neutral or that truth is always a gift to the communities it touches.

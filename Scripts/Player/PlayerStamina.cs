@@ -78,4 +78,16 @@ public partial class PlayerStamina : Node
         CurrentMax = BaseMaxStamina;
         Current = CurrentMax;
     }
+
+    /// <summary>
+    /// Applies restored stamina values from a save. Clamps to current bounds.
+    /// </summary>
+    /// <param name="savedCurrent">Saved current stamina.</param>
+    /// <param name="savedCurrentMax">Saved fatigue-adjusted maximum.</param>
+    public void ApplySaveState(float savedCurrent, float savedCurrentMax)
+    {
+        CurrentMax = Mathf.Clamp(savedCurrentMax, MinimumMax, BaseMaxStamina);
+        Current = Mathf.Clamp(savedCurrent, 0f, CurrentMax);
+        EmitSignal(SignalName.StaminaChanged, Current, CurrentMax, BaseMaxStamina);
+    }
 }
