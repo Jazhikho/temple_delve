@@ -106,12 +106,22 @@ public partial class AnalysisWorkstation : Control
 			return;
 		}
 
-		PlayerInventory.PlacedItem item = _inventory.GetCell(0, 0);
+		PlayerInventory.PlacedItem item = null;
+		foreach (PlayerInventory.PlacedItem candidate in _inventory.Items)
+		{
+			if (candidate.Data != null && candidate.Data.Id == itemId)
+			{
+				item = candidate;
+				break;
+			}
+		}
+
 		if (item == null)
 		{
-			GD.PrintErr($"AnalysisWorkstation: Inventory item not found.");
+			GD.PrintErr($"AnalysisWorkstation: Inventory item '{itemId}' not found.");
 			return;
 		}
+
 		stage.ShowInventoryItem(item);
 	}
 

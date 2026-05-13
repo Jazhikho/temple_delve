@@ -106,15 +106,21 @@ public class PropertyBagEntry
 
         if (Type == TypeInt)
         {
-            long parsedInt = 0;
-            long.TryParse(Value, NumberStyles.Integer, invariant, out parsedInt);
-            return (int)parsedInt;
+            if (!long.TryParse(Value, NumberStyles.Integer, invariant, out long parsedInt))
+            {
+                GD.PrintErr(
+                    $"PropertyBagEntry.ToVariant: Could not parse int from '{Value}'; returning 0.");
+            }
+            return parsedInt;
         }
 
         if (Type == TypeFloat)
         {
-            double parsedFloat = 0;
-            double.TryParse(Value, NumberStyles.Float, invariant, out parsedFloat);
+            if (!double.TryParse(Value, NumberStyles.Float, invariant, out double parsedFloat))
+            {
+                GD.PrintErr(
+                    $"PropertyBagEntry.ToVariant: Could not parse float from '{Value}'; returning 0.");
+            }
             return (float)parsedFloat;
         }
 
@@ -123,15 +129,27 @@ public class PropertyBagEntry
             string[] parts = Value.Split(',');
             if (parts.Length != 3)
             {
+                GD.PrintErr(
+                    $"PropertyBagEntry.ToVariant: Expected 3 components for vector3, "
+                    + $"got {parts.Length} in '{Value}'; returning Vector3.Zero.");
                 return Vector3.Zero;
             }
 
-            float x = 0f;
-            float y = 0f;
-            float z = 0f;
-            float.TryParse(parts[0], NumberStyles.Float, invariant, out x);
-            float.TryParse(parts[1], NumberStyles.Float, invariant, out y);
-            float.TryParse(parts[2], NumberStyles.Float, invariant, out z);
+            if (!float.TryParse(parts[0], NumberStyles.Float, invariant, out float x))
+            {
+                GD.PrintErr(
+                    $"PropertyBagEntry.ToVariant: Could not parse vector3.X from '{parts[0]}'; using 0.");
+            }
+            if (!float.TryParse(parts[1], NumberStyles.Float, invariant, out float y))
+            {
+                GD.PrintErr(
+                    $"PropertyBagEntry.ToVariant: Could not parse vector3.Y from '{parts[1]}'; using 0.");
+            }
+            if (!float.TryParse(parts[2], NumberStyles.Float, invariant, out float z))
+            {
+                GD.PrintErr(
+                    $"PropertyBagEntry.ToVariant: Could not parse vector3.Z from '{parts[2]}'; using 0.");
+            }
             return new Vector3(x, y, z);
         }
 

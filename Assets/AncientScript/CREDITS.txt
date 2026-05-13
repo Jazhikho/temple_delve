@@ -1,0 +1,13 @@
+Temple Delve Ancient Script Starter Set
+
+These rune assets are original Temple Delve production artifacts generated for the
+project's starter syllabary. Their visual direction was inspired by:
+
+- user-provided reference sheets in this design thread
+- watabou's RuneGeneratorOS: https://github.com/watabou/RuneGeneratorOS
+
+Important note:
+- RuneGeneratorOS was used as an inspiration reference only.
+- No upstream source files, generated rune sheets, or code were copied into this folder.
+- If the project later incorporates direct upstream assets or code, the licensing
+  and attribution requirements must be reviewed separately before release.

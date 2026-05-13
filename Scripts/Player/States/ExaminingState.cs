@@ -1,8 +1,9 @@
 using Godot;
 
 /// <summary>
-/// Player is frozen in place, examining a world object.
-/// E performs the object's action (pick up / use), Escape closes.
+/// Locks the player in place while they examine a WorldObject.
+/// The interact action performs the object's action (pick up / use) and the
+/// ui_cancel action closes examination and returns to Grounded.
 /// </summary>
 public partial class ExaminingState : PlayerState
 {
@@ -49,7 +50,11 @@ public partial class ExaminingState : PlayerState
         P.Velocity = Vector3.Zero;
         P.MoveAndSlide();
 
-        if (!IsInstanceValid(_target)) { Close(); return; }
+        if (!IsInstanceValid(_target))
+        {
+            Close();
+            return;
+        }
 
         if (_target.HasAction
             && _target.CanAct(P)
@@ -61,7 +66,9 @@ public partial class ExaminingState : PlayerState
         }
 
         if (Input.IsActionJustPressed("ui_cancel"))
+        {
             Close();
+        }
     }
 
     /// <summary>

@@ -1,6 +1,11 @@
 using Godot;
 using System.Collections.Generic;
 
+/// <summary>
+/// Manages the player's grid-based inventory. Handles stacking, multi-cell placements,
+/// weight tracking, and save/load round-trips.
+/// Emits signals whenever contents or weight change so UI stays in sync without polling.
+/// </summary>
 public partial class PlayerInventory : Node
 {
     [Export] public int GridColumns = 8;
@@ -15,13 +20,14 @@ public partial class PlayerInventory : Node
 
     /// <summary>
     /// One contiguous placement of an item on the grid.
+    /// GridX/GridY mark the top-left origin cell; multi-cell items occupy additional cells.
     /// </summary>
     public class PlacedItem
     {
-        public ItemData Data;
-        public int GridX;
-        public int GridY;
-        public int Quantity;
+        public ItemData Data { get; set; }
+        public int GridX { get; set; }
+        public int GridY { get; set; }
+        public int Quantity { get; set; }
     }
 
     private readonly List<PlacedItem> _items = new();

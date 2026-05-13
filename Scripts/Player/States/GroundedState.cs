@@ -1,7 +1,16 @@
 using Godot;
 
+/// <summary>
+/// Standard locomotion state: walk, sprint, jump, interact, and inventory access.
+/// Also classifies sprinting obstacles and transitions into Parkour, Climbing, Balancing,
+/// or Airborne as appropriate.
+/// </summary>
 public partial class GroundedState : PlayerState
 {
+	/// <summary>
+	/// Advances grounded movement and checks for state transitions each physics frame.
+	/// </summary>
+	/// <param name="dt">Frame delta time in seconds.</param>
 	public override void Tick(float dt)
 	{
 		Vector3 vel = P.Velocity;

@@ -1,7 +1,9 @@
 using Godot;
 
 /// <summary>
-/// Freezes the player while the inventory screen is open.
+/// Freezes horizontal movement while the inventory screen is open.
+/// Applies gravity so the player still lands naturally; closes on inventory
+/// or ui_cancel input. Falls to Airborne if the floor disappears.
 /// </summary>
 public partial class InventoryState : PlayerState
 {

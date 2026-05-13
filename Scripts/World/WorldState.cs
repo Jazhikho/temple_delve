@@ -17,7 +17,11 @@ public partial class WorldState : Node
 
     private readonly Dictionary<string, SiteState> _siteStates = new();
 
-    private readonly HashSet<PersistentObject> _registeredObjects = new();
+    /// <summary>
+    /// Registered persistent objects keyed by PersistenceId for O(1) duplicate detection
+    /// and fast lookup during site snapshots.
+    /// </summary>
+    private readonly Dictionary<string, PersistentObject> _registeredObjects = new();
 
     /// <summary>
     /// Godot lifecycle: subscribes to SiteManager travel events.
@@ -252,20 +256,19 @@ public partial class WorldState : Node
             return;
         }
 
-        foreach (PersistentObject existing in _registeredObjects)
+        if (_registeredObjects.TryGetValue(
+                persistentObject.PersistenceId,
+                out PersistentObject existing)
+            && existing != persistentObject)
         {
-            if (existing != persistentObject
-                && existing.PersistenceId == persistentObject.PersistenceId)
-            {
-                GD.PrintErr(
-                    $"WorldState: Duplicate PersistenceId '{persistentObject.PersistenceId}' "
-                    + $"between '{existing.GetPath()}' and '{persistentObject.GetPath()}'. "
-                    + "Skipping registration.");
-                return;
-            }
+            GD.PrintErr(
+                $"WorldState: Duplicate PersistenceId '{persistentObject.PersistenceId}' "
+                + $"between '{existing.GetPath()}' and '{persistentObject.GetPath()}'. "
+                + "Skipping registration.");
+            return;
         }
 
-        _registeredObjects.Add(persistentObject);
+        _registeredObjects[persistentObject.PersistenceId] = persistentObject;
     }
 
     /// <summary>
@@ -274,7 +277,13 @@ public partial class WorldState : Node
     /// <param name="persistentObject">Component leaving the tree.</param>
     public void UnregisterPersistentObject(PersistentObject persistentObject)
     {
-        _registeredObjects.Remove(persistentObject);
+        if (_registeredObjects.TryGetValue(
+                persistentObject.PersistenceId,
+                out PersistentObject stored)
+            && stored == persistentObject)
+        {
+            _registeredObjects.Remove(persistentObject.PersistenceId);
+        }
     }
 
     /// <summary>
@@ -310,7 +319,7 @@ public partial class WorldState : Node
 
         SiteState state = GetOrCreateSiteState(siteId);
 
-        foreach (PersistentObject obj in _registeredObjects)
+        foreach (PersistentObject obj in _registeredObjects.Values)
         {
             if (!IsInstanceValid(obj))
             {
@@ -337,12 +346,11 @@ public partial class WorldState : Node
     /// Builds a JSON-friendly mirror of all site states for inclusion in SaveData.
     /// </summary>
     /// <returns>Per-site snapshots keyed by site id.</returns>
-    public System.Collections.Generic.Dictionary<string, SiteStateSave> BuildSnapshot()
+    public Dictionary<string, SiteStateSave> BuildSnapshot()
     {
-        System.Collections.Generic.Dictionary<string, SiteStateSave> snapshot =
-            new System.Collections.Generic.Dictionary<string, SiteStateSave>();
+        Dictionary<string, SiteStateSave> snapshot = new Dictionary<string, SiteStateSave>();
 
-        foreach (System.Collections.Generic.KeyValuePair<string, SiteState> pair in _siteStates)
+        foreach (KeyValuePair<string, SiteState> pair in _siteStates)
         {
             SiteState state = pair.Value;
             SiteStateSave saveState = new SiteStateSave();
@@ -361,9 +369,9 @@ public partial class WorldState : Node
                 {
                     foreach (Variant propKey in record.Properties.Keys)
                     {
-                        string keyString = propKey.AsString();
+                        string propKeyString = propKey.AsString();
                         Variant propValue = record.Properties[propKey];
-                        saveRecord.Properties[keyString] = PropertyBagEntry.FromVariant(propValue);
+                        saveRecord.Properties[propKeyString] = PropertyBagEntry.FromVariant(propValue);
                     }
                 }
 
@@ -392,7 +400,7 @@ public partial class WorldState : Node
     /// Replaces all site state with data loaded from a save snapshot.
     /// </summary>
     /// <param name="snapshot">Deserialized site states, or null to clear only.</param>
-    public void RestoreFromSnapshot(System.Collections.Generic.Dictionary<string, SiteStateSave> snapshot)
+    public void RestoreFromSnapshot(Dictionary<string, SiteStateSave> snapshot)
     {
         _siteStates.Clear();
         if (snapshot == null)
@@ -400,7 +408,7 @@ public partial class WorldState : Node
             return;
         }
 
-        foreach (System.Collections.Generic.KeyValuePair<string, SiteStateSave> pair in snapshot)
+        foreach (KeyValuePair<string, SiteStateSave> pair in snapshot)
         {
             SiteStateSave saveState = pair.Value;
             SiteState state = new SiteState();
@@ -415,8 +423,7 @@ public partial class WorldState : Node
                 record.PositionOverride = saveRecord.Position.ToVector3();
                 record.RotationDegreesOverride = saveRecord.RotationDegrees.ToVector3();
                 record.Properties = new Godot.Collections.Dictionary();
-                foreach (System.Collections.Generic.KeyValuePair<string, PropertyBagEntry> propPair
-                         in saveRecord.Properties)
+                foreach (KeyValuePair<string, PropertyBagEntry> propPair in saveRecord.Properties)
                 {
                     record.Properties[propPair.Key] = propPair.Value.ToVariant();
                 }

@@ -72,6 +72,10 @@ public partial class GameManager : Node
 
     private PauseMenu _activePauseMenu;
 
+    private PlayerController _activePlayer;
+
+    private PlayerKnowledge _playerKnowledge;
+
     /// <summary>
     /// Returns manual slot id for 1-based index (1..ManualSlotCount).
     /// </summary>
@@ -96,6 +100,29 @@ public partial class GameManager : Node
         }
 
         return ids.ToArray();
+    }
+
+    /// <summary>
+    /// Called by PlayerController when it enters the tree, providing a typed reference
+    /// for save captures and state restoration.
+    /// </summary>
+    /// <param name="player">The active player controller instance.</param>
+    public void RegisterPlayer(PlayerController player)
+    {
+        _activePlayer = player;
+    }
+
+    /// <summary>
+    /// Called by PlayerController when it exits the tree.
+    /// Clears the reference only if it matches the departing instance.
+    /// </summary>
+    /// <param name="player">The departing player controller instance.</param>
+    public void UnregisterPlayer(PlayerController player)
+    {
+        if (_activePlayer == player)
+        {
+            _activePlayer = null;
+        }
     }
 
     /// <summary>
@@ -139,6 +166,13 @@ public partial class GameManager : Node
         }
 
         GetTree().AutoAcceptQuit = false;
+
+        _playerKnowledge = GD.Load<PlayerKnowledge>(PlayerKnowledgeResourcePath);
+        if (_playerKnowledge == null)
+        {
+            GD.PrintErr(
+                $"GameManager: Could not load PlayerKnowledge from '{PlayerKnowledgeResourcePath}'.");
+        }
 
         Variant configuredVersion = ProjectSettings.GetSetting("application/config/version", "0.0.1");
         string asString = configuredVersion.AsString();
@@ -458,15 +492,14 @@ public partial class GameManager : Node
             }
         }
 
-        PlayerController player = GetTree().GetFirstNodeInGroup("Player") as PlayerController;
-        if (player != null)
+        if (_activePlayer != null && IsInstanceValid(_activePlayer))
         {
-            CurrentSave.Player = player.CaptureSaveState();
+            CurrentSave.Player = _activePlayer.CaptureSaveState();
         }
         else
         {
             GD.PrintErr(
-                "GameManager: No player found while capturing save; keeping last known player state.");
+                "GameManager: No active player registered; keeping last known player state.");
         }
 
         if (_worldState != null)
@@ -485,11 +518,12 @@ public partial class GameManager : Node
 
     private void MergeKnowledgeIntoSave(PlayerSaveData playerData)
     {
-        PlayerKnowledge knowledge = GD.Load<PlayerKnowledge>(PlayerKnowledgeResourcePath);
-        if (knowledge == null)
+        if (_playerKnowledge == null)
         {
             return;
         }
+
+        PlayerKnowledge knowledge = _playerKnowledge;
 
         playerData.KnowledgeGuesses.Clear();
         playerData.KnowledgeFound.Clear();
@@ -527,15 +561,15 @@ public partial class GameManager : Node
             return true;
         }
 
-        PlayerController player = GetTree().GetFirstNodeInGroup("Player") as PlayerController;
-        if (player == null)
+        if (_activePlayer == null || !IsInstanceValid(_activePlayer))
         {
             GD.PrintErr(
-                "GameManager: No PlayerController found after scene load; saved state cannot be applied.");
+                "GameManager: No PlayerController registered after scene load; "
+                + "saved player state cannot be applied.");
             return false;
         }
 
-        player.ApplySaveState(pendingPlayerState);
+        _activePlayer.ApplySaveState(pendingPlayerState);
         return true;
     }
 
@@ -614,12 +648,12 @@ public partial class GameManager : Node
 
     private void ResetPlayerKnowledge()
     {
-        PlayerKnowledge knowledge = GD.Load<PlayerKnowledge>(PlayerKnowledgeResourcePath);
-        if (knowledge == null)
+        if (_playerKnowledge == null)
         {
             return;
         }
 
+        PlayerKnowledge knowledge = _playerKnowledge;
         knowledge.Guesses.Clear();
         knowledge.Found.Clear();
         knowledge.EmitSignal(PlayerKnowledge.SignalName.KnowledgeChanged);
@@ -627,12 +661,12 @@ public partial class GameManager : Node
 
     private void RestorePlayerKnowledge(PlayerSaveData playerData)
     {
-        PlayerKnowledge knowledge = GD.Load<PlayerKnowledge>(PlayerKnowledgeResourcePath);
-        if (knowledge == null)
+        if (_playerKnowledge == null)
         {
             return;
         }
 
+        PlayerKnowledge knowledge = _playerKnowledge;
         knowledge.Guesses.Clear();
         knowledge.Found.Clear();
 

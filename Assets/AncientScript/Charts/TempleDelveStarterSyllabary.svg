@@ -1,0 +1,751 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="2136" viewBox="0 0 1060 2136">
+  <rect width="100%" height="100%" fill="#e6dfd2" />
+  <rect x="20" y="20" width="100%" height="100%" fill="none" />
+  <text x="530.00" y="42.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="26" fill="#3b3127" text-anchor="middle">Temple Delve Starter Syllabary</text>
+<text x="172.00" y="78.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">a</text>
+<text x="284.00" y="78.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">e</text>
+<text x="396.00" y="78.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">i</text>
+<text x="508.00" y="78.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">o</text>
+<text x="620.00" y="78.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">u</text>
+<text x="732.00" y="78.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">ä</text>
+<text x="844.00" y="78.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">ï</text>
+<text x="956.00" y="78.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">ë</text>
+<text x="72.00" y="154.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">V</text>
+  <rect x="122" y="102" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="168.96,130.32 168.96,183.52 200.88,183.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="168.96,130.32 200.88,130.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,183.52 211.52,183.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="172.00" y="192.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">a</text>
+  <rect x="234" y="102" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="280.96,130.32 280.96,183.52 312.88,183.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="280.96,130.32 312.88,130.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,130.32 323.52,130.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="284.00" y="192.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">e</text>
+  <rect x="346" y="102" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="392.96,130.32 392.96,183.52 424.88,183.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="392.96,130.32 424.88,130.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="371.68,130.32 382.32,130.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="396.00" y="192.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">i</text>
+  <rect x="458" y="102" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="504.96,130.32 504.96,183.52 536.88,183.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="504.96,130.32 536.88,130.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="483.68,183.52 494.32,183.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="508.00" y="192.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">o</text>
+  <rect x="570" y="102" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="616.96,130.32 616.96,183.52 648.88,183.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="616.96,130.32 648.88,130.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,172.88 627.60,183.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="620.00" y="192.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">u</text>
+  <rect x="682" y="102" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="728.96,130.32 728.96,183.52 760.88,183.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="728.96,130.32 760.88,130.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="707.68,183.52 718.32,183.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,183.52 771.52,183.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="732.00" y="192.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ä</text>
+  <rect x="794" y="102" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="840.96,130.32 840.96,183.52 872.88,183.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="840.96,130.32 872.88,130.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="819.68,130.32 830.32,130.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="872.88,130.32 883.52,130.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="844.00" y="192.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ï</text>
+  <rect x="906" y="102" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="952.96,130.32 952.96,183.52 984.88,183.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="952.96,130.32 984.88,130.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,151.60 995.52,151.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="956.00" y="192.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ë</text>
+<text x="72.00" y="266.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">p</text>
+  <rect x="122" y="214" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="158.32,242.32 200.88,242.32 200.88,284.88 158.32,284.88" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,295.52 211.52,295.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="172.00" y="304.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">pa</text>
+  <rect x="234" y="214" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="270.32,242.32 312.88,242.32 312.88,284.88 270.32,284.88" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,242.32 323.52,242.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="284.00" y="304.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">pe</text>
+  <rect x="346" y="214" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="382.32,242.32 424.88,242.32 424.88,284.88 382.32,284.88" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="371.68,242.32 382.32,242.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="396.00" y="304.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">pi</text>
+  <rect x="458" y="214" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="494.32,242.32 536.88,242.32 536.88,284.88 494.32,284.88" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="483.68,295.52 494.32,295.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="508.00" y="304.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">po</text>
+  <rect x="570" y="214" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="606.32,242.32 648.88,242.32 648.88,284.88 606.32,284.88" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,284.88 627.60,295.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="620.00" y="304.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">pu</text>
+  <rect x="682" y="214" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="718.32,242.32 760.88,242.32 760.88,284.88 718.32,284.88" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="707.68,295.52 718.32,295.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,295.52 771.52,295.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="732.00" y="304.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">pä</text>
+  <rect x="794" y="214" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="830.32,242.32 872.88,242.32 872.88,284.88 830.32,284.88" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="819.68,242.32 830.32,242.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="872.88,242.32 883.52,242.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="844.00" y="304.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">pï</text>
+  <rect x="906" y="214" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="942.32,242.32 984.88,242.32 984.88,284.88 942.32,284.88" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,263.60 995.52,263.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="956.00" y="304.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">pë</text>
+<text x="72.00" y="378.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">b</text>
+  <rect x="122" y="326" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="158.32,354.32 200.88,354.32 200.88,396.88 158.32,396.88" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,407.52 211.52,407.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <circle cx="160.45" cy="356.45" r="3.04" fill="#181513" />
+<text x="172.00" y="416.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ba</text>
+  <rect x="234" y="326" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="270.32,354.32 312.88,354.32 312.88,396.88 270.32,396.88" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,354.32 323.52,354.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <circle cx="272.45" cy="356.45" r="3.04" fill="#181513" />
+<text x="284.00" y="416.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">be</text>
+  <rect x="346" y="326" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="382.32,354.32 424.88,354.32 424.88,396.88 382.32,396.88" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="371.68,354.32 382.32,354.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <circle cx="384.45" cy="356.45" r="3.04" fill="#181513" />
+<text x="396.00" y="416.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">bi</text>
+  <rect x="458" y="326" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="494.32,354.32 536.88,354.32 536.88,396.88 494.32,396.88" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="483.68,407.52 494.32,407.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <circle cx="496.45" cy="356.45" r="3.04" fill="#181513" />
+<text x="508.00" y="416.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">bo</text>
+  <rect x="570" y="326" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="606.32,354.32 648.88,354.32 648.88,396.88 606.32,396.88" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,396.88 627.60,407.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <circle cx="608.45" cy="356.45" r="3.04" fill="#181513" />
+<text x="620.00" y="416.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">bu</text>
+  <rect x="682" y="326" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="718.32,354.32 760.88,354.32 760.88,396.88 718.32,396.88" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="707.68,407.52 718.32,407.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,407.52 771.52,407.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <circle cx="720.45" cy="356.45" r="3.04" fill="#181513" />
+<text x="732.00" y="416.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">bä</text>
+  <rect x="794" y="326" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="830.32,354.32 872.88,354.32 872.88,396.88 830.32,396.88" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="819.68,354.32 830.32,354.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="872.88,354.32 883.52,354.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <circle cx="832.45" cy="356.45" r="3.04" fill="#181513" />
+<text x="844.00" y="416.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">bï</text>
+  <rect x="906" y="326" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="942.32,354.32 984.88,354.32 984.88,396.88 942.32,396.88" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,375.60 995.52,375.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <circle cx="944.45" cy="356.45" r="3.04" fill="#181513" />
+<text x="956.00" y="416.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">bë</text>
+<text x="72.00" y="490.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">t</text>
+  <rect x="122" y="438" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="158.32,466.32 200.88,466.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="179.60,466.32 179.60,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="158.32,519.52 200.88,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,519.52 211.52,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="172.00" y="528.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ta</text>
+  <rect x="234" y="438" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="270.32,466.32 312.88,466.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="291.60,466.32 291.60,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="270.32,519.52 312.88,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,466.32 323.52,466.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="284.00" y="528.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">te</text>
+  <rect x="346" y="438" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="382.32,466.32 424.88,466.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="403.60,466.32 403.60,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="382.32,519.52 424.88,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="371.68,466.32 382.32,466.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="396.00" y="528.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ti</text>
+  <rect x="458" y="438" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="494.32,466.32 536.88,466.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="515.60,466.32 515.60,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="494.32,519.52 536.88,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="483.68,519.52 494.32,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="508.00" y="528.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">to</text>
+  <rect x="570" y="438" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="606.32,466.32 648.88,466.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,466.32 627.60,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="606.32,519.52 648.88,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,508.88 627.60,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="620.00" y="528.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">tu</text>
+  <rect x="682" y="438" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="718.32,466.32 760.88,466.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="739.60,466.32 739.60,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="718.32,519.52 760.88,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="707.68,519.52 718.32,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,519.52 771.52,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="732.00" y="528.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">tä</text>
+  <rect x="794" y="438" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="830.32,466.32 872.88,466.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="851.60,466.32 851.60,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="830.32,519.52 872.88,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="819.68,466.32 830.32,466.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="872.88,466.32 883.52,466.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="844.00" y="528.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">tï</text>
+  <rect x="906" y="438" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="942.32,466.32 984.88,466.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="963.60,466.32 963.60,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="942.32,519.52 984.88,519.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,487.60 995.52,487.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="956.00" y="528.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">të</text>
+<text x="72.00" y="602.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">d</text>
+  <rect x="122" y="550" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="158.32,578.32 200.88,578.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="179.60,578.32 179.60,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="158.32,631.52 200.88,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,631.52 211.52,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <circle cx="160.45" cy="580.45" r="3.04" fill="#181513" />
+<text x="172.00" y="640.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">da</text>
+  <rect x="234" y="550" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="270.32,578.32 312.88,578.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="291.60,578.32 291.60,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="270.32,631.52 312.88,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,578.32 323.52,578.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <circle cx="272.45" cy="580.45" r="3.04" fill="#181513" />
+<text x="284.00" y="640.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">de</text>
+  <rect x="346" y="550" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="382.32,578.32 424.88,578.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="403.60,578.32 403.60,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="382.32,631.52 424.88,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="371.68,578.32 382.32,578.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <circle cx="384.45" cy="580.45" r="3.04" fill="#181513" />
+<text x="396.00" y="640.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">di</text>
+  <rect x="458" y="550" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="494.32,578.32 536.88,578.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="515.60,578.32 515.60,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="494.32,631.52 536.88,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="483.68,631.52 494.32,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <circle cx="496.45" cy="580.45" r="3.04" fill="#181513" />
+<text x="508.00" y="640.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">do</text>
+  <rect x="570" y="550" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="606.32,578.32 648.88,578.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,578.32 627.60,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="606.32,631.52 648.88,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,620.88 627.60,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <circle cx="608.45" cy="580.45" r="3.04" fill="#181513" />
+<text x="620.00" y="640.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">du</text>
+  <rect x="682" y="550" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="718.32,578.32 760.88,578.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="739.60,578.32 739.60,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="718.32,631.52 760.88,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="707.68,631.52 718.32,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,631.52 771.52,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <circle cx="720.45" cy="580.45" r="3.04" fill="#181513" />
+<text x="732.00" y="640.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">dä</text>
+  <rect x="794" y="550" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="830.32,578.32 872.88,578.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="851.60,578.32 851.60,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="830.32,631.52 872.88,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="819.68,578.32 830.32,578.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="872.88,578.32 883.52,578.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <circle cx="832.45" cy="580.45" r="3.04" fill="#181513" />
+<text x="844.00" y="640.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">dï</text>
+  <rect x="906" y="550" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="942.32,578.32 984.88,578.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="963.60,578.32 963.60,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="942.32,631.52 984.88,631.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,599.60 995.52,599.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <circle cx="944.45" cy="580.45" r="3.04" fill="#181513" />
+<text x="956.00" y="640.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">dë</text>
+<text x="72.00" y="714.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">k</text>
+  <rect x="122" y="662" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="158.32,690.32 158.32,743.52 200.88,743.52 200.88,700.96" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,743.52 211.52,743.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="172.00" y="752.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ka</text>
+  <rect x="234" y="662" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="270.32,690.32 270.32,743.52 312.88,743.52 312.88,700.96" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,690.32 323.52,690.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="284.00" y="752.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ke</text>
+  <rect x="346" y="662" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="382.32,690.32 382.32,743.52 424.88,743.52 424.88,700.96" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="371.68,690.32 382.32,690.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="396.00" y="752.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ki</text>
+  <rect x="458" y="662" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="494.32,690.32 494.32,743.52 536.88,743.52 536.88,700.96" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="483.68,743.52 494.32,743.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="508.00" y="752.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ko</text>
+  <rect x="570" y="662" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="606.32,690.32 606.32,743.52 648.88,743.52 648.88,700.96" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,732.88 627.60,743.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="620.00" y="752.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ku</text>
+  <rect x="682" y="662" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="718.32,690.32 718.32,743.52 760.88,743.52 760.88,700.96" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="707.68,743.52 718.32,743.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,743.52 771.52,743.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="732.00" y="752.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">kä</text>
+  <rect x="794" y="662" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="830.32,690.32 830.32,743.52 872.88,743.52 872.88,700.96" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="819.68,690.32 830.32,690.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="872.88,690.32 883.52,690.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="844.00" y="752.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">kï</text>
+  <rect x="906" y="662" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="942.32,690.32 942.32,743.52 984.88,743.52 984.88,700.96" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,711.60 995.52,711.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="956.00" y="752.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">kë</text>
+<text x="72.00" y="826.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">s</text>
+  <rect x="122" y="774" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="200.88,802.32 158.32,802.32 158.32,823.60 190.24,823.60 190.24,855.52 158.32,855.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,855.52 211.52,855.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="172.00" y="864.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">sa</text>
+  <rect x="234" y="774" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="312.88,802.32 270.32,802.32 270.32,823.60 302.24,823.60 302.24,855.52 270.32,855.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,802.32 323.52,802.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="284.00" y="864.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">se</text>
+  <rect x="346" y="774" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="424.88,802.32 382.32,802.32 382.32,823.60 414.24,823.60 414.24,855.52 382.32,855.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="371.68,802.32 382.32,802.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="396.00" y="864.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">si</text>
+  <rect x="458" y="774" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="536.88,802.32 494.32,802.32 494.32,823.60 526.24,823.60 526.24,855.52 494.32,855.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="483.68,855.52 494.32,855.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="508.00" y="864.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">so</text>
+  <rect x="570" y="774" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="648.88,802.32 606.32,802.32 606.32,823.60 638.24,823.60 638.24,855.52 606.32,855.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,844.88 627.60,855.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="620.00" y="864.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">su</text>
+  <rect x="682" y="774" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="760.88,802.32 718.32,802.32 718.32,823.60 750.24,823.60 750.24,855.52 718.32,855.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="707.68,855.52 718.32,855.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,855.52 771.52,855.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="732.00" y="864.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">sä</text>
+  <rect x="794" y="774" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="872.88,802.32 830.32,802.32 830.32,823.60 862.24,823.60 862.24,855.52 830.32,855.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="819.68,802.32 830.32,802.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="872.88,802.32 883.52,802.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="844.00" y="864.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">sï</text>
+  <rect x="906" y="774" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="984.88,802.32 942.32,802.32 942.32,823.60 974.24,823.60 974.24,855.52 942.32,855.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,823.60 995.52,823.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="956.00" y="864.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">së</text>
+<text x="72.00" y="938.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">sh</text>
+  <rect x="122" y="886" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="158.32,914.32 179.60,914.32 179.60,967.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,914.32 179.60,914.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="158.32,935.60 200.88,935.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,967.52 211.52,967.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="172.00" y="976.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">sha</text>
+  <rect x="234" y="886" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="270.32,914.32 291.60,914.32 291.60,967.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,914.32 291.60,914.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="270.32,935.60 312.88,935.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,914.32 323.52,914.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="284.00" y="976.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">she</text>
+  <rect x="346" y="886" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="382.32,914.32 403.60,914.32 403.60,967.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="424.88,914.32 403.60,914.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="382.32,935.60 424.88,935.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="371.68,914.32 382.32,914.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="396.00" y="976.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">shi</text>
+  <rect x="458" y="886" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="494.32,914.32 515.60,914.32 515.60,967.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="536.88,914.32 515.60,914.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="494.32,935.60 536.88,935.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="483.68,967.52 494.32,967.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="508.00" y="976.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">sho</text>
+  <rect x="570" y="886" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="606.32,914.32 627.60,914.32 627.60,967.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="648.88,914.32 627.60,914.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="606.32,935.60 648.88,935.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,956.88 627.60,967.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="620.00" y="976.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">shu</text>
+  <rect x="682" y="886" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="718.32,914.32 739.60,914.32 739.60,967.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,914.32 739.60,914.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="718.32,935.60 760.88,935.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="707.68,967.52 718.32,967.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,967.52 771.52,967.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="732.00" y="976.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">shä</text>
+  <rect x="794" y="886" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="830.32,914.32 851.60,914.32 851.60,967.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="872.88,914.32 851.60,914.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="830.32,935.60 872.88,935.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="819.68,914.32 830.32,914.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="872.88,914.32 883.52,914.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="844.00" y="976.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">shï</text>
+  <rect x="906" y="886" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="942.32,914.32 963.60,914.32 963.60,967.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,914.32 963.60,914.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="942.32,935.60 984.88,935.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,935.60 995.52,935.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="956.00" y="976.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">shë</text>
+<text x="72.00" y="1050.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">m</text>
+  <rect x="122" y="998" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="158.32,1026.32 158.32,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="179.60,1026.32 179.60,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,1026.32 200.88,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="158.32,1026.32 200.88,1026.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,1079.52 211.52,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="172.00" y="1088.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ma</text>
+  <rect x="234" y="998" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="270.32,1026.32 270.32,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="291.60,1026.32 291.60,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,1026.32 312.88,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="270.32,1026.32 312.88,1026.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,1026.32 323.52,1026.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="284.00" y="1088.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">me</text>
+  <rect x="346" y="998" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="382.32,1026.32 382.32,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="403.60,1026.32 403.60,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="424.88,1026.32 424.88,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="382.32,1026.32 424.88,1026.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="371.68,1026.32 382.32,1026.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="396.00" y="1088.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">mi</text>
+  <rect x="458" y="998" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="494.32,1026.32 494.32,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="515.60,1026.32 515.60,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="536.88,1026.32 536.88,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="494.32,1026.32 536.88,1026.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="483.68,1079.52 494.32,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="508.00" y="1088.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">mo</text>
+  <rect x="570" y="998" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="606.32,1026.32 606.32,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,1026.32 627.60,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="648.88,1026.32 648.88,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="606.32,1026.32 648.88,1026.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,1068.88 627.60,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="620.00" y="1088.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">mu</text>
+  <rect x="682" y="998" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="718.32,1026.32 718.32,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="739.60,1026.32 739.60,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,1026.32 760.88,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="718.32,1026.32 760.88,1026.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="707.68,1079.52 718.32,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,1079.52 771.52,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="732.00" y="1088.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">mä</text>
+  <rect x="794" y="998" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="830.32,1026.32 830.32,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="851.60,1026.32 851.60,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="872.88,1026.32 872.88,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="830.32,1026.32 872.88,1026.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="819.68,1026.32 830.32,1026.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="872.88,1026.32 883.52,1026.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="844.00" y="1088.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">mï</text>
+  <rect x="906" y="998" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="942.32,1026.32 942.32,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="963.60,1026.32 963.60,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,1026.32 984.88,1079.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="942.32,1026.32 984.88,1026.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,1047.60 995.52,1047.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="956.00" y="1088.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">më</text>
+<text x="72.00" y="1162.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">n</text>
+  <rect x="122" y="1110" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="158.32,1138.32 200.88,1138.32 200.88,1191.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="168.96,1159.60 200.88,1159.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,1191.52 211.52,1191.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="172.00" y="1200.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">na</text>
+  <rect x="234" y="1110" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="270.32,1138.32 312.88,1138.32 312.88,1191.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="280.96,1159.60 312.88,1159.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,1138.32 323.52,1138.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="284.00" y="1200.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ne</text>
+  <rect x="346" y="1110" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="382.32,1138.32 424.88,1138.32 424.88,1191.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="392.96,1159.60 424.88,1159.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="371.68,1138.32 382.32,1138.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="396.00" y="1200.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ni</text>
+  <rect x="458" y="1110" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="494.32,1138.32 536.88,1138.32 536.88,1191.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="504.96,1159.60 536.88,1159.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="483.68,1191.52 494.32,1191.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="508.00" y="1200.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">no</text>
+  <rect x="570" y="1110" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="606.32,1138.32 648.88,1138.32 648.88,1191.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="616.96,1159.60 648.88,1159.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,1180.88 627.60,1191.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="620.00" y="1200.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">nu</text>
+  <rect x="682" y="1110" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="718.32,1138.32 760.88,1138.32 760.88,1191.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="728.96,1159.60 760.88,1159.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="707.68,1191.52 718.32,1191.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,1191.52 771.52,1191.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="732.00" y="1200.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">nä</text>
+  <rect x="794" y="1110" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="830.32,1138.32 872.88,1138.32 872.88,1191.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="840.96,1159.60 872.88,1159.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="819.68,1138.32 830.32,1138.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="872.88,1138.32 883.52,1138.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="844.00" y="1200.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">nï</text>
+  <rect x="906" y="1110" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="942.32,1138.32 984.88,1138.32 984.88,1191.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="952.96,1159.60 984.88,1159.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,1159.60 995.52,1159.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="956.00" y="1200.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">në</text>
+<text x="72.00" y="1274.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">ng</text>
+  <rect x="122" y="1222" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="158.32,1250.32 158.32,1303.52 200.88,1303.52 200.88,1250.32 179.60,1250.32 179.60,1282.24" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,1303.52 211.52,1303.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="172.00" y="1312.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">nga</text>
+  <rect x="234" y="1222" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="270.32,1250.32 270.32,1303.52 312.88,1303.52 312.88,1250.32 291.60,1250.32 291.60,1282.24" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,1250.32 323.52,1250.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="284.00" y="1312.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">nge</text>
+  <rect x="346" y="1222" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="382.32,1250.32 382.32,1303.52 424.88,1303.52 424.88,1250.32 403.60,1250.32 403.60,1282.24" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="371.68,1250.32 382.32,1250.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="396.00" y="1312.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ngi</text>
+  <rect x="458" y="1222" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="494.32,1250.32 494.32,1303.52 536.88,1303.52 536.88,1250.32 515.60,1250.32 515.60,1282.24" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="483.68,1303.52 494.32,1303.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="508.00" y="1312.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ngo</text>
+  <rect x="570" y="1222" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="606.32,1250.32 606.32,1303.52 648.88,1303.52 648.88,1250.32 627.60,1250.32 627.60,1282.24" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,1292.88 627.60,1303.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="620.00" y="1312.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ngu</text>
+  <rect x="682" y="1222" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="718.32,1250.32 718.32,1303.52 760.88,1303.52 760.88,1250.32 739.60,1250.32 739.60,1282.24" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="707.68,1303.52 718.32,1303.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,1303.52 771.52,1303.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="732.00" y="1312.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ngä</text>
+  <rect x="794" y="1222" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="830.32,1250.32 830.32,1303.52 872.88,1303.52 872.88,1250.32 851.60,1250.32 851.60,1282.24" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="819.68,1250.32 830.32,1250.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="872.88,1250.32 883.52,1250.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="844.00" y="1312.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ngï</text>
+  <rect x="906" y="1222" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="942.32,1250.32 942.32,1303.52 984.88,1303.52 984.88,1250.32 963.60,1250.32 963.60,1282.24" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,1271.60 995.52,1271.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="956.00" y="1312.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ngë</text>
+<text x="72.00" y="1386.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">r</text>
+  <rect x="122" y="1334" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="158.32,1362.32 200.88,1362.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="158.32,1362.32 158.32,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="158.32,1415.52 200.88,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,1415.52 211.52,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="172.00" y="1424.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ra</text>
+  <rect x="234" y="1334" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="270.32,1362.32 312.88,1362.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="270.32,1362.32 270.32,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="270.32,1415.52 312.88,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,1362.32 323.52,1362.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="284.00" y="1424.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">re</text>
+  <rect x="346" y="1334" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="382.32,1362.32 424.88,1362.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="382.32,1362.32 382.32,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="382.32,1415.52 424.88,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="371.68,1362.32 382.32,1362.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="396.00" y="1424.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ri</text>
+  <rect x="458" y="1334" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="494.32,1362.32 536.88,1362.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="494.32,1362.32 494.32,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="494.32,1415.52 536.88,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="483.68,1415.52 494.32,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="508.00" y="1424.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ro</text>
+  <rect x="570" y="1334" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="606.32,1362.32 648.88,1362.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="606.32,1362.32 606.32,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="606.32,1415.52 648.88,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,1404.88 627.60,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="620.00" y="1424.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ru</text>
+  <rect x="682" y="1334" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="718.32,1362.32 760.88,1362.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="718.32,1362.32 718.32,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="718.32,1415.52 760.88,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="707.68,1415.52 718.32,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,1415.52 771.52,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="732.00" y="1424.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">rä</text>
+  <rect x="794" y="1334" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="830.32,1362.32 872.88,1362.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="830.32,1362.32 830.32,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="830.32,1415.52 872.88,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="819.68,1362.32 830.32,1362.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="872.88,1362.32 883.52,1362.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="844.00" y="1424.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">rï</text>
+  <rect x="906" y="1334" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="942.32,1362.32 984.88,1362.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="942.32,1362.32 942.32,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="942.32,1415.52 984.88,1415.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,1383.60 995.52,1383.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="956.00" y="1424.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">rë</text>
+<text x="72.00" y="1498.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">l</text>
+  <rect x="122" y="1446" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="168.96,1474.32 168.96,1527.52 200.88,1527.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,1527.52 200.88,1506.24" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="168.96,1495.60 200.88,1495.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,1527.52 211.52,1527.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="172.00" y="1536.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">la</text>
+  <rect x="234" y="1446" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="280.96,1474.32 280.96,1527.52 312.88,1527.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,1527.52 312.88,1506.24" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="280.96,1495.60 312.88,1495.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,1474.32 323.52,1474.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="284.00" y="1536.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">le</text>
+  <rect x="346" y="1446" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="392.96,1474.32 392.96,1527.52 424.88,1527.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="424.88,1527.52 424.88,1506.24" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="392.96,1495.60 424.88,1495.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="371.68,1474.32 382.32,1474.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="396.00" y="1536.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">li</text>
+  <rect x="458" y="1446" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="504.96,1474.32 504.96,1527.52 536.88,1527.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="536.88,1527.52 536.88,1506.24" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="504.96,1495.60 536.88,1495.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="483.68,1527.52 494.32,1527.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="508.00" y="1536.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">lo</text>
+  <rect x="570" y="1446" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="616.96,1474.32 616.96,1527.52 648.88,1527.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="648.88,1527.52 648.88,1506.24" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="616.96,1495.60 648.88,1495.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,1516.88 627.60,1527.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="620.00" y="1536.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">lu</text>
+  <rect x="682" y="1446" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="728.96,1474.32 728.96,1527.52 760.88,1527.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,1527.52 760.88,1506.24" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="728.96,1495.60 760.88,1495.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="707.68,1527.52 718.32,1527.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,1527.52 771.52,1527.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="732.00" y="1536.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">lä</text>
+  <rect x="794" y="1446" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="840.96,1474.32 840.96,1527.52 872.88,1527.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="872.88,1527.52 872.88,1506.24" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="840.96,1495.60 872.88,1495.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="819.68,1474.32 830.32,1474.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="872.88,1474.32 883.52,1474.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="844.00" y="1536.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">lï</text>
+  <rect x="906" y="1446" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="952.96,1474.32 952.96,1527.52 984.88,1527.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,1527.52 984.88,1506.24" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="952.96,1495.60 984.88,1495.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,1495.60 995.52,1495.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="956.00" y="1536.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">lë</text>
+<text x="72.00" y="1610.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">y</text>
+  <rect x="122" y="1558" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="158.32,1586.32 179.60,1607.60 200.88,1586.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="179.60,1607.60 179.60,1639.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,1639.52 211.52,1639.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="172.00" y="1648.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ya</text>
+  <rect x="234" y="1558" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="270.32,1586.32 291.60,1607.60 312.88,1586.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="291.60,1607.60 291.60,1639.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,1586.32 323.52,1586.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="284.00" y="1648.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ye</text>
+  <rect x="346" y="1558" width="100" height="100" rx="10" fill="#ddd6ca" stroke="#cabfb1" stroke-width="2" />
+<text x="396.00" y="1614.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="24" fill="#3b3127" text-anchor="middle">—</text>
+  <rect x="458" y="1558" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="494.32,1586.32 515.60,1607.60 536.88,1586.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="515.60,1607.60 515.60,1639.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="483.68,1639.52 494.32,1639.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="508.00" y="1648.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">yo</text>
+  <rect x="570" y="1558" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="606.32,1586.32 627.60,1607.60 648.88,1586.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,1607.60 627.60,1639.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,1628.88 627.60,1639.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="620.00" y="1648.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">yu</text>
+  <rect x="682" y="1558" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="718.32,1586.32 739.60,1607.60 760.88,1586.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="739.60,1607.60 739.60,1639.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="707.68,1639.52 718.32,1639.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,1639.52 771.52,1639.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="732.00" y="1648.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">yä</text>
+  <rect x="794" y="1558" width="100" height="100" rx="10" fill="#ddd6ca" stroke="#cabfb1" stroke-width="2" />
+<text x="844.00" y="1614.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="24" fill="#3b3127" text-anchor="middle">—</text>
+  <rect x="906" y="1558" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="942.32,1586.32 963.60,1607.60 984.88,1586.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="963.60,1607.60 963.60,1639.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,1607.60 995.52,1607.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="956.00" y="1648.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">yë</text>
+<text x="72.00" y="1722.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">w</text>
+  <rect x="122" y="1670" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="158.32,1708.96 158.32,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="179.60,1698.32 179.60,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,1708.96 200.88,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="158.32,1751.52 200.88,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,1751.52 211.52,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="172.00" y="1760.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">wa</text>
+  <rect x="234" y="1670" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="270.32,1708.96 270.32,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="291.60,1698.32 291.60,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,1708.96 312.88,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="270.32,1751.52 312.88,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,1698.32 323.52,1698.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="284.00" y="1760.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">we</text>
+  <rect x="346" y="1670" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="382.32,1708.96 382.32,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="403.60,1698.32 403.60,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="424.88,1708.96 424.88,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="382.32,1751.52 424.88,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="371.68,1698.32 382.32,1698.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="396.00" y="1760.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">wi</text>
+  <rect x="458" y="1670" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="494.32,1708.96 494.32,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="515.60,1698.32 515.60,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="536.88,1708.96 536.88,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="494.32,1751.52 536.88,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="483.68,1751.52 494.32,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="508.00" y="1760.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">wo</text>
+  <rect x="570" y="1670" width="100" height="100" rx="10" fill="#ddd6ca" stroke="#cabfb1" stroke-width="2" />
+<text x="620.00" y="1726.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="24" fill="#3b3127" text-anchor="middle">—</text>
+  <rect x="682" y="1670" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="718.32,1708.96 718.32,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="739.60,1698.32 739.60,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,1708.96 760.88,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="718.32,1751.52 760.88,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="707.68,1751.52 718.32,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,1751.52 771.52,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="732.00" y="1760.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">wä</text>
+  <rect x="794" y="1670" width="100" height="100" rx="10" fill="#ddd6ca" stroke="#cabfb1" stroke-width="2" />
+<text x="844.00" y="1726.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="24" fill="#3b3127" text-anchor="middle">—</text>
+  <rect x="906" y="1670" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="942.32,1708.96 942.32,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="963.60,1698.32 963.60,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,1708.96 984.88,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="942.32,1751.52 984.88,1751.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,1719.60 995.52,1719.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="956.00" y="1760.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">wë</text>
+<text x="72.00" y="1834.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">h</text>
+  <rect x="122" y="1782" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="158.32,1810.32 158.32,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,1810.32 200.88,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="158.32,1831.60 200.88,1831.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="200.88,1863.52 211.52,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="172.00" y="1872.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ha</text>
+  <rect x="234" y="1782" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="270.32,1810.32 270.32,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,1810.32 312.88,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="270.32,1831.60 312.88,1831.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="312.88,1810.32 323.52,1810.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="284.00" y="1872.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">he</text>
+  <rect x="346" y="1782" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="382.32,1810.32 382.32,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="424.88,1810.32 424.88,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="382.32,1831.60 424.88,1831.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="371.68,1810.32 382.32,1810.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="396.00" y="1872.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">hi</text>
+  <rect x="458" y="1782" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="494.32,1810.32 494.32,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="536.88,1810.32 536.88,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="494.32,1831.60 536.88,1831.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="483.68,1863.52 494.32,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="508.00" y="1872.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ho</text>
+  <rect x="570" y="1782" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="606.32,1810.32 606.32,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="648.88,1810.32 648.88,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="606.32,1831.60 648.88,1831.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="627.60,1852.88 627.60,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="620.00" y="1872.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">hu</text>
+  <rect x="682" y="1782" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="718.32,1810.32 718.32,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,1810.32 760.88,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="718.32,1831.60 760.88,1831.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="707.68,1863.52 718.32,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="760.88,1863.52 771.52,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="732.00" y="1872.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">hä</text>
+  <rect x="794" y="1782" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="830.32,1810.32 830.32,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="872.88,1810.32 872.88,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="830.32,1831.60 872.88,1831.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="819.68,1810.32 830.32,1810.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="872.88,1810.32 883.52,1810.32" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="844.00" y="1872.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">hï</text>
+  <rect x="906" y="1782" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="942.32,1810.32 942.32,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,1810.32 984.88,1863.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="942.32,1831.60 984.88,1831.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="984.88,1831.60 995.52,1831.60" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="956.00" y="1872.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">hë</text>
+<text x="72.00" y="1946.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="18" fill="#3b3127" text-anchor="middle">Final</text>
+  <rect x="122" y="1894" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="168.96,1932.96 168.96,1975.52 200.88,1975.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="172.00" y="1984.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">n</text>
+  <rect x="234" y="1894" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="270.32,1932.96 270.32,1975.52 312.88,1975.52 312.88,1932.96 291.60,1932.96 291.60,1954.24" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="284.00" y="1984.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">ng</text>
+  <rect x="346" y="1894" width="100" height="100" rx="10" fill="#f4efe6" stroke="#c3b7a7" stroke-width="2" />
+  <polyline points="392.96,1932.96 392.96,1975.52 424.88,1975.52" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <polyline points="424.88,1975.52 424.88,1954.24" stroke="#181513" stroke-width="6.84" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+  <circle cx="433.39" cy="1932.96" r="3.04" fill="#181513" />
+<text x="396.00" y="1984.00" font-family="Noto Sans, Segoe UI, sans-serif" font-size="14" fill="#3b3127" text-anchor="middle">g</text>
+</svg>

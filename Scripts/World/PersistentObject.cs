@@ -166,6 +166,9 @@ public partial class PersistentObject : Node
     {
         if (_worldState == null || _siteManager == null)
         {
+            GD.PrintErr(
+                $"PersistentObject '{PersistenceId}': WorldState or SiteManager is null during "
+                + "RestoreState — persistence will not be applied for this object.");
             IsRestored = true;
             EmitSignal(SignalName.StateRestored);
             return;

@@ -1,5 +1,10 @@
 using Godot;
 
+/// <summary>
+/// Attaches the player to a tagged climbable wall. Supports directional movement,
+/// dyno lunges (stamina-cost jumps along the wall plane), and ledge hand-offs.
+/// Falls off automatically if stamina runs out.
+/// </summary>
 public partial class ClimbingState : PlayerState
 {
     [Export] public float DynoDistance = 1.6f;
@@ -15,24 +20,27 @@ public partial class ClimbingState : PlayerState
     /// <summary>
     /// Attaches the player to a climbable wall at the given contact point and outward normal.
     /// </summary>
+    /// <param name="wallPt">World-space contact point on the wall.</param>
+    /// <param name="normal">Outward surface normal at the contact point.</param>
     public void Begin(Vector3 wallPt, Vector3 normal)
     {
         _normal = normal;
         _lastWallPt = wallPt;
         _dynoT = -1f;
-        Vector3 t = wallPt + normal * 0.25f;
-        Vector3 p = P.GlobalPosition;
-        p.X = t.X;
-        p.Z = t.Z;
-        P.GlobalPosition = p;
+        Vector3 snapTarget = wallPt + normal * 0.25f;
+        Vector3 pos = P.GlobalPosition;
+        pos.X = snapTarget.X;
+        pos.Z = snapTarget.Z;
+        P.GlobalPosition = pos;
         P.Velocity = Vector3.Zero;
         Cam.SetBodyYaw(Mathf.Atan2(normal.X, normal.Z));
         P.ChangeState("Climbing");
     }
 
     /// <summary>
-    /// Handles climb movement, stamina, dyno lunges, and transitions off the wall.
+    /// Handles climb movement, stamina drain, dyno lunges, and transitions off the wall.
     /// </summary>
+    /// <param name="dt">Frame delta time in seconds.</param>
     public override void Tick(float dt)
     {
         Stam.Drain(Stam.ClimbDrain * dt);
@@ -71,14 +79,14 @@ public partial class ClimbingState : PlayerState
             move = move.Normalized();
         }
 
-        Vector3 prev = P.GlobalPosition;
+        Vector3 prevPos = P.GlobalPosition;
         P.GlobalPosition += move * P.ClimbSpeed * dt;
 
         if (P.GlobalPosition.Y < 0f)
         {
-            Vector3 g = P.GlobalPosition;
-            g.Y = 0f;
-            P.GlobalPosition = g;
+            Vector3 clamped = P.GlobalPosition;
+            clamped.Y = 0f;
+            P.GlobalPosition = clamped;
             P.Velocity = Vector3.Zero;
             P.ChangeState("Grounded");
             return;
@@ -95,7 +103,8 @@ public partial class ClimbingState : PlayerState
         {
             return;
         }
-        P.GlobalPosition = prev;
+
+        P.GlobalPosition = prevPos;
     }
 
     /// <summary>
@@ -126,12 +135,13 @@ public partial class ClimbingState : PlayerState
     /// <summary>
     /// Advances the dyno; on losing the wall, hands off to ledge hang or falls airborne.
     /// </summary>
+    /// <param name="dt">Frame delta time in seconds.</param>
     private void TickDyno(float dt)
     {
         _dynoT += dt;
         float a = Mathf.Clamp(_dynoT / DynoDuration, 0f, 1f);
-        float e = 1f - (1f - a) * (1f - a);
-        P.GlobalPosition = _dynoStart.Lerp(_dynoEnd, e);
+        float eased = 1f - (1f - a) * (1f - a);
+        P.GlobalPosition = _dynoStart.Lerp(_dynoEnd, eased);
 
         P.WallCheck.ForceRaycastUpdate();
         if (!P.WallCheck.IsColliding())
@@ -159,30 +169,31 @@ public partial class ClimbingState : PlayerState
     {
         _lastWallPt = P.WallCheck.GetCollisionPoint();
         _normal = P.WallCheck.GetCollisionNormal();
-        Vector3 t = _lastWallPt + _normal * 0.25f;
-        Vector3 p = P.GlobalPosition;
-        p.X = t.X;
-        p.Z = t.Z;
-        P.GlobalPosition = p;
+        Vector3 snapTarget = _lastWallPt + _normal * 0.25f;
+        Vector3 pos = P.GlobalPosition;
+        pos.X = snapTarget.X;
+        pos.Z = snapTarget.Z;
+        P.GlobalPosition = pos;
         P.Rotation = new Vector3(0f, Mathf.Atan2(_normal.X, _normal.Z), 0f);
     }
 
     /// <summary>
     /// If a horizontal ledge exists above the last wall contact, transitions to hanging on it.
     /// </summary>
+    /// <returns>True when a ledge hand-off was initiated.</returns>
     private bool TryHandOffToLedge()
     {
-        var sp = P.GetWorld3D().DirectSpaceState;
-        Vector3 flatN = new Vector3(_normal.X, 0f, _normal.Z);
-        Vector3 probe = _lastWallPt - flatN * 0.05f;
+        PhysicsDirectSpaceState3D sp = P.GetWorld3D().DirectSpaceState;
+        Vector3 flatNormal = new Vector3(_normal.X, 0f, _normal.Z);
+        Vector3 probe = _lastWallPt - flatNormal * 0.05f;
         Vector3 from = probe;
         from.Y = P.GlobalPosition.Y + 1.5f;
         Vector3 to = probe;
         to.Y = P.GlobalPosition.Y - 1.5f;
 
-        var q = PhysicsRayQueryParameters3D.Create(from, to);
+        PhysicsRayQueryParameters3D q = PhysicsRayQueryParameters3D.Create(from, to);
         q.Exclude = new Godot.Collections.Array<Rid> { P.GetRid() };
-        var hit = sp.IntersectRay(q);
+        Godot.Collections.Dictionary hit = sp.IntersectRay(q);
         if (hit.Count == 0)
         {
             return false;
@@ -206,7 +217,7 @@ public partial class ClimbingState : PlayerState
     }
 
     /// <summary>
-    /// Jump + back: launches away from the wall into the air.
+    /// Jump + back input: launches away from the wall into the air.
     /// </summary>
     private void JumpOff()
     {

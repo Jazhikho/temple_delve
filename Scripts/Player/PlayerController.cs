@@ -1,6 +1,11 @@
 using Godot;
 using System.Collections.Generic;
 
+/// <summary>
+/// Root CharacterBody3D for the player. Owns movement parameters, cached node references,
+/// the state machine, stamina, inventory, scan library, and interaction management.
+/// States in Scripts/Player/States/ drive all per-frame behavior via Tick().
+/// </summary>
 public partial class PlayerController : CharacterBody3D
 {
 	[ExportGroup("Movement")]
@@ -40,12 +45,18 @@ public partial class PlayerController : CharacterBody3D
 
 	public InteractionManager Interaction { get; private set; }
 
-	public Vector3 AirMomentum;
-	public float GrabCooldown;
+	/// <summary>Horizontal momentum carried into and through airborne states.</summary>
+	public Vector3 AirMomentum { get; set; }
+
+	/// <summary>Seconds remaining before the next wall/ledge grab is allowed.</summary>
+	public float GrabCooldown { get; set; }
 
 	private readonly Dictionary<string, PlayerState> _states = new();
 	private PlayerState _current;
 
+	/// <summary>
+	/// Godot lifecycle: caches node references, initializes all states, registers with GameManager.
+	/// </summary>
 	public override void _Ready()
 	{
 		Gravity = (float)ProjectSettings.GetSetting("physics/3d/default_gravity");
@@ -75,8 +86,24 @@ public partial class PlayerController : CharacterBody3D
 		}
 
 		ChangeState("Grounded");
+
+		GameManager gameManager = GetNodeOrNull<GameManager>("/root/GameManager");
+		gameManager?.RegisterPlayer(this);
 	}
 
+	/// <summary>
+	/// Godot lifecycle: unregisters from GameManager when leaving the tree.
+	/// </summary>
+	public override void _ExitTree()
+	{
+		GameManager gameManager = GetNodeOrNull<GameManager>("/root/GameManager");
+		gameManager?.UnregisterPlayer(this);
+	}
+
+	/// <summary>
+	/// Godot physics tick: advances grab cooldown and delegates to the active state.
+	/// </summary>
+	/// <param name="delta">Physics frame duration in seconds.</param>
 	public override void _PhysicsProcess(double delta)
 	{
 		float dt = (float)delta;
@@ -87,6 +114,11 @@ public partial class PlayerController : CharacterBody3D
 		_current?.Tick(dt);
 	}
 
+	/// <summary>
+	/// Exits the current state and transitions to the named state.
+	/// Also updates camera lock-yaw for states that control facing.
+	/// </summary>
+	/// <param name="name">State name matching the child node name under "States".</param>
 	public void ChangeState(string name)
 	{
 		_current?.Exit();
@@ -97,6 +129,12 @@ public partial class PlayerController : CharacterBody3D
 		_current.Enter();
 	}
 
+	/// <summary>
+	/// Returns the typed state for the given name. Throws if not found or wrong type.
+	/// </summary>
+	/// <typeparam name="T">Concrete state type.</typeparam>
+	/// <param name="name">State node name.</param>
+	/// <returns>Cast state instance.</returns>
 	public T GetState<T>(string name) where T : PlayerState
 	{
 		return _states[name] as T;
@@ -217,6 +255,10 @@ public partial class PlayerController : CharacterBody3D
 
 	// ── Shared queries ────────────────────────────────────
 
+	/// <summary>
+	/// Returns true when WallCheck is hitting a node tagged as Climbable.
+	/// </summary>
+	/// <returns>True when a climbable wall is directly in front of the player.</returns>
 	public bool IsWallClimbable()
 	{
 		return WallCheck.IsColliding()
@@ -224,6 +266,13 @@ public partial class PlayerController : CharacterBody3D
 			   && n.IsInGroup("Climbable");
 	}
 
+	/// <summary>
+	/// Fires a downward ray from above the wall contact to locate the top ledge Y coordinate.
+	/// </summary>
+	/// <param name="wallPt">Wall surface contact point.</param>
+	/// <param name="wallN">Outward wall normal.</param>
+	/// <param name="searchUp">Height above the player to start the probe.</param>
+	/// <returns>Ledge Y in world space, or -1 when none is found.</returns>
 	public float FindLedgeY(Vector3 wallPt, Vector3 wallN, float searchUp)
 	{
 		PhysicsDirectSpaceState3D sp = GetWorld3D().DirectSpaceState;
@@ -244,8 +293,9 @@ public partial class PlayerController : CharacterBody3D
 
 	/// <summary>
 	/// Probes the four footprint corners of the hitbox.
-	/// Returns true if any corner has no ground beneath it.
+	/// Returns true if any corner has no ground beneath it, indicating a narrow surface.
 	/// </summary>
+	/// <returns>True when at least one corner is unsupported.</returns>
 	public bool IsOnNarrowSurface()
 	{
 		Vector3 right = GlobalTransform.Basis.X;

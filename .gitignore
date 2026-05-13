@@ -15,7 +15,9 @@ Desktop.ini
 .idea/
 
 # Large files
-/Assets/
+/Assets/*
+!/Assets/AncientScript/
+!/Assets/AncientScript/**
 *.glb
 *.glb.import
 *.jpg

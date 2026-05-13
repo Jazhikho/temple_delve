@@ -30,7 +30,7 @@ public partial class InteractionManager : Area3D
 		if (!HasDetectionShape())
 		{
 			GD.PushError(
-                "InteractionManager requires at least one CollisionShape3D child. "
+				"InteractionManager requires at least one CollisionShape3D child. "
 				+ "Configure the shape, collision mask (layer 5 for WorldObject areas), "
 				+ "and monitoring in the editor.");
 			return;
@@ -94,7 +94,10 @@ public partial class InteractionManager : Area3D
 		Vector3 origin = _player.GlobalPosition + Vector3.Up;
 		Vector3 fwd = -_player.GlobalTransform.Basis.Z;
 		fwd.Y = 0f;
-		if (fwd.LengthSquared() < 0.0001f) fwd = Vector3.Forward;
+		if (fwd.LengthSquared() < 0.0001f)
+		{
+			fwd = Vector3.Forward;
+		}
 		fwd = fwd.Normalized();
 
 		float maxRad = Mathf.DegToRad(MaxAngleDeg);

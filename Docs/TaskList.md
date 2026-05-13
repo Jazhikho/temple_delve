@@ -2,12 +2,29 @@
 
 ---
 
+## Current slice focus
+
+This section defines the **next small, narrow backlog** for the current milestone: one playable sacred field site with translation as the primary showcase. Items below are the immediate target; the rest of the document remains the broader backlog for later slices.
+
+- [ ] Write a **slice brief** for `Contact Shrine / Memorial Court`: arrival fantasy, start-to-finish route, ending beat, and what the player should understand by the end.
+- [ ] Define the **field-only translation contract**: vocabulary count, confidence states used in this slice, how hypotheses are entered, and how revision works without institute comparison.
+- [ ] Define the site's **teaching set**: 2 to 3 inscriptions, 1 inspectable object, 1 architecture-text clue, and which repeated tokens each one teaches.
+- [ ] Author the sacred site's **critical path traversal**: one climb, one balance section, one squeeze / tight passage, and one close-inspection reveal, each tied to a clue rather than movement for its own sake.
+- [ ] Implement a **field notebook MVP**: inscription capture, object note, hypothesis note, and unresolved-question entry types only.
+- [ ] Implement **inspection readability** for the slice: camera framing, zoom, and clear distinction between observed text and current hypothesis.
+- [ ] Create the first pass of the **translation UI flow**: select token, assign hypothesis, review current guess, and see repeated uses across the level.
+- [ ] Build the sacred site as a **playable level** with a complete start, mid-level discovery beat, and closing vista / note that establishes the ancient-language mystery.
+- [ ] Add a **field-only acceptance checklist** and smoke test path for this slice.
+
+---
+
 ## Design
 
 ### Narrative, tone, and endings (GDD 1.01)
 
 - [ ] Choose and document the **core myth / sacred narrative placeholder** (one focal taboo, term, route, or separation story) for the vertical slice; specify how layers are revealed without a single “religion disproved” beat.
 - [ ] **Pressure cast** for the slice: which NPC roles from the GDD (custodian, elder, mentor, reformist, bureaucrat, desecration-fear believer, skeptical scholar, “publish at any cost”) appear, and what each wants from Tera’s disclosures.
+- [ ] **Predecessor scholar note chain** for the slice: define what the buried / missing institute scholar discovered, where their notes surface, and how they expose archival distortion without replacing player interpretation.
 - [ ] **Ending axes** design: map player-visible outcomes to GDD victory logic—what Tera concludes, how confidently she speaks, what she reveals, to whom, when—plus stances (corrective scholar, custodian, destabilizer, collaborative synthesis) without reducing stakes to faction legitimacy or war verdict.
 - [ ] **Writing pass** against GDD **non-goals**: no “superstition vs science” framing, no automatic emancipation through truth, no simple ownership claim over the past; audit placeholder strings and early VO/script outlines.
 
@@ -79,6 +96,7 @@
 ### Language, knowledge, and gating
 
 - [ ] **`TranslationConfidence`** enum aligned to GDD: Unknown, Speculative, Likely, Confirmed, Contested.
+- [ ] **Translation group** authoring model: data-driven grouping for related glyphs / terms / teaching clusters so unlock and comparison logic does not live only in scene scripts.
 - [ ] **`TermHypothesis`** (or equivalent) with `lexicon_entry_id`, gloss, confidence, site/tick provenance—move beyond raw `Dictionary` glyph → string in `PlayerKnowledge` when ready.
 - [ ] **Hypothesis CRUD**: revise confidence, mark contested, no silent deletion (respect “no punitive wipe” save policy).
 - [ ] **Evaluator** service: given knowledge + inscription, produce display string (known gloss vs unknown glyph); centralize what `Token` / `Inscription` do ad hoc today.
@@ -87,6 +105,7 @@
 ### Journal, archive UI, and workstation
 
 - [ ] **`JournalEntry`** model with discriminant (inscription capture, note, map pin, unresolved question, link edge, etc.).
+- [ ] **`ArchiveRecord`** resource / DTO + authoring workflow for institute notes, oral fragments, colonial records, and predecessor-scholar material; make them linkable from journal and workstation views.
 - [ ] **Inscription capture** entries: snapshot text, `site_id`, anchor/transform, timestamp.
 - [ ] **Journal repository** in save DTO: stable ordering, unique ids, filters (site, term, object type, confidence, unresolved, narrative thread), substring search, manual **link** edges.
 - [ ] **Three-way** text styling in detail views: observed raw, institute legacy translation, Tera hypothesis.
@@ -101,7 +120,8 @@
 ### Hub and strategic layer
 
 - [ ] **Institute gameplay hooks**: archive terminal or desk opens correct journal/archive tab; optional **mission board** or objective provider from flags.
-- [ ] **Rest / save anchor** at institute (optional narrative beat); pause menu already supports manual save—wire in-world station if design wants diegetic save only in hub.
+- [ ] **Rest / save anchors**: decide institute and expedition rest-point behavior, then wire diegetic save points if the GDD save policy is kept instead of pause-menu-only saving.
+- [ ] **Site lead / dependency** definitions: data-driven archive leads, translation gates, permit requirements, route-safety requirements, and unlock reasons for travel progression.
 - [ ] **Travel resolver** expansion: permits, war blocks, standardized deny reason/message (`CanTravelTo` today: availability + route blocked only).
 - [ ] **Return-to-hub** flow polish from expedition scenes (consistent with `SiteManager.TravelTo`).
 
@@ -110,6 +130,7 @@
 - [ ] **`TimePhase`** or expedition counter for authored beats (no wall-clock sim required).
 - [ ] **War pressure** tier driving travel denials and optional audio one-shots (amplifier, not primary conflict—per GDD).
 - [ ] **`TimeOfDayPreset`** resource and hooks from narrative flags (institute morning, site dusk, etc.).
+- [ ] **`WeatherPreset`** or equivalent authored exterior states tied to mood, audio, and route-safety messaging; keep weather atmospheric rather than systemic survival.
 - [ ] **Typed or generated `StoryFlags`** access: known keys in one module to avoid string drift; optional journal log on important mutations.
 - [ ] **Endgame choice** data: publication / suppression / staged release / entrusted transfer / collaborative synthesis paths + resolution handler.
 - [ ] **Ending scoring** inputs (evidence completeness, hypothesis metrics, harm counters—define tables or formulas).
@@ -144,6 +165,7 @@
 - [ ] **Gameplay settings** resource + persistence: mouse sensitivity, invert Y, FOV, subtitles, text scale, UI opacity, camera shake reduction, remapping data (audio buses already persist separately).
 - [ ] **Remap UI** over Godot `InputMap` or curated action list.
 - [ ] **Subtitle panel** with speaker name + queue for future VO.
+- [ ] **Optional guidance cues** setting and hooks (route reminder, clue nudge, objective highlight) aligned with GDD accessibility appendix.
 - [ ] **Controller focus** navigation on journal, workstation, and menus if gamepad is in slice scope.
 
 ### Save, load, and tools
@@ -167,11 +189,9 @@
 
 ## Production
 
-- [ ] Freeze **Godot 4.6 .NET** target and write **engine upgrade policy** in repo notes (`project.godot` already targets 4.6 / Forward+).
-- [ ] **Project naming and folder conventions** doc (or enforce in PR review) for scenes, scripts, resources—align with `claude.md` / team rules.
 - [ ] **Author scene-flow diagram**: boot → menu → load/new → hub or resume site → expedition → return (reference actual `GameManager` + `SiteManager` behavior).
 - [ ] **Build / smoke checklist**: open project, run boot scene, no C# errors—manual gate or CI first step.
-- [ ] **Vertical slice acceptance** (systems demo): one institute load from intended boot path; one field site reachable via travel and returnable; ≥3 interactable types (examine, pickup, inscription read → knowledge/journal path); one **translation-confidence** gate (door/terminal) if that system ships in slice; save mid-site, quit, load restores pose, flags, site state, and knowledge.
+- [ ] **Current vertical slice acceptance** (field demo): one sacred field site playable start-to-finish; traversal touches climb, balance, squeeze, and close inspection; ≥3 clue encounters across inscription / object / architecture; player can assign and revise translation hypotheses in-level; field notebook captures findings; end beat establishes the ancient-language mystery without requiring institute comparison.
 
 ---
 

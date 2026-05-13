@@ -13,6 +13,12 @@ public partial class SiteManager : Node
     [Export]
     public string StartingSiteId { get; set; } = "institute";
 
+    [Export(PropertyHint.File, "*.tscn")]
+    public string TransitScreenScenePath { get; set; } = "res://Scenes/UI/TransitScreen.tscn";
+
+    [Export(PropertyHint.File, "*.tscn")]
+    public string RegionMapScenePath { get; set; } = "res://Scenes/UI/RegionMap.tscn";
+
     [Signal]
     public delegate void TravelStartedEventHandler(string fromSiteId, string toSiteId);
 
@@ -153,10 +159,11 @@ public partial class SiteManager : Node
 
     private async void ExecuteTransit(SiteData destination, TransitRoute route)
     {
-        PackedScene transitPacked = GD.Load<PackedScene>("res://Scenes/UI/TransitScreen.tscn");
+        PackedScene transitPacked = GD.Load<PackedScene>(TransitScreenScenePath);
         if (transitPacked == null)
         {
-            GD.PrintErr("SiteManager: Could not load TransitScreen.tscn.");
+            GD.PrintErr(
+                $"SiteManager: Could not load transit screen from '{TransitScreenScenePath}'.");
             _isTraveling = false;
             return;
         }
@@ -164,16 +171,32 @@ public partial class SiteManager : Node
         TransitScreen transitScreen = transitPacked.Instantiate<TransitScreen>();
         GetTree().Root.AddChild(transitScreen);
 
-        string travelText = string.IsNullOrEmpty(route.TravelDescription)
-            ? $"Traveling to {destination.DisplayName}..."
-            : route.TravelDescription;
+        string travelText;
+        if (string.IsNullOrEmpty(route.TravelDescription))
+        {
+            travelText = $"Traveling to {destination.DisplayName}...";
+        }
+        else
+        {
+            travelText = route.TravelDescription;
+        }
 
         await transitScreen.PlayTransitIn(travelText);
 
-        CurrentSiteId = destination.SiteId;
-        GetTree().ChangeSceneToFile(destination.ScenePath);
+        Error sceneError = GetTree().ChangeSceneToFile(destination.ScenePath);
+        if (sceneError != Error.Ok)
+        {
+            GD.PrintErr(
+                $"SiteManager: ChangeSceneToFile failed for '{destination.ScenePath}' "
+                + $"(Error: {sceneError}). Travel aborted.");
+            await transitScreen.PlayTransitOut();
+            transitScreen.QueueFree();
+            _isTraveling = false;
+            return;
+        }
 
-        // Wait for the new scene to finish loading and run its first frame.
+        CurrentSiteId = destination.SiteId;
+
         await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
         await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
 
@@ -198,10 +221,11 @@ public partial class SiteManager : Node
 
     private void OpenRegionMap()
     {
-        PackedScene regionMapPacked = GD.Load<PackedScene>("res://Scenes/UI/RegionMap.tscn");
+        PackedScene regionMapPacked = GD.Load<PackedScene>(RegionMapScenePath);
         if (regionMapPacked == null)
         {
-            GD.PrintErr("SiteManager: Could not load RegionMap.tscn.");
+            GD.PrintErr(
+                $"SiteManager: Could not load region map from '{RegionMapScenePath}'.");
             return;
         }
 

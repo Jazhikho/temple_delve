@@ -444,6 +444,42 @@ The single-player experience is a steadily tightening loop of exploration, archi
 - Revise hypotheses, unlock new lines of travel, and deepen the historical picture.
 - Deal with growing scrutiny from institutions, devotees, scholars, and neighbors—and the consequences of knowing too much in a time when identity narratives are already under strain.
 
+## Current vertical slice target
+
+The **current vertical slice** is narrower than the full game loop above. Its purpose is to prove the **field fantasy** and the **translation gameplay** before the institute and comparison layers are added.
+
+### Slice scope
+
+- One playable sacred field site: **Contact Shrine / Memorial Court**.
+- Tera **stumbles across** the site rather than arriving through a formal institute mission.
+- The primary showcase is a **Heaven's Vault-like translation loop** built around contextual guessing, repeated symbols, and provisional meaning.
+- The slice should touch the major **field systems**: traversal, inspection, inscription reading, hypothesis entry, and notebook capture.
+
+### Explicitly deferred to the next slice
+
+- The institute hub.
+- Workstation comparison.
+- Revisits with stronger readings.
+- Archive cross-reference and oral comparison.
+- Major revelations about living continuity.
+- Ethical disclosure and ending branches.
+
+### Narrative target
+
+The slice should end with only a modest conclusion: **this place is clearly linked to an ancient past, and its writing can be meaningfully approached through context**. It should not yet reveal that living tradition preserves that past in transformed form.
+
+### Translation target
+
+The slice should support a small curated vocabulary and let the player:
+
+- inspect inscriptions and symbolic objects in-world,
+- assign provisional meanings,
+- revise those meanings as more spatial and material context appears,
+- see the difference between **observed text** and **current hypothesis**,
+- and leave the level wanting to continue the language puzzle.
+
+The system must not auto-solve the site's inscriptions or present a single “correct answer” screen in this slice.
+
 ## Progression model
 
 Progression is knowledge-first. The player does not mainly gain power through damage output, inventory rarity, or crafting level. They gain power by being less wrong about the world—and by seeing more clearly how ancient function, living belief, and colonial mediation have diverged.
@@ -460,7 +496,7 @@ The background war sharpens these pressures by making identity, belonging, and s
 
 ## Narrative arc
 
-**Beginning.** Tera starts with accepted scholarship and some excitement about uncovering an ancient human civilization whose relationship to living communities appears distant or broken.
+**Beginning.** Tera starts with accepted scholarship and some excitement about uncovering an ancient human civilization whose relationship to living communities appears distant or broken. In the current vertical slice, this is framed much more simply: she has field curiosity, minimal prior context, and a chance encounter with a site that feels older and stranger than expected.
 
 **Middle.** She begins to connect inscriptions, artifacts, oral fragments, and sacred geography. Evidence suggests that living traditions preserve continuity, but in altered form. What seemed like “pure religion” or “mere folklore” starts to look like compressed history, transformed law, or ritualized memory.
 
@@ -473,6 +509,8 @@ The background war sharpens these pressures by making identity, belonging, and s
 The current descendant tradition should include at least one central narrative, taboo, or sacred term that Tera’s work gradually complicates. This should not be a simple matter of proving the belief false. Instead, the game should reveal that the present form of the narrative is historically layered: preserving genuine continuity while also reflecting collapse, adaptation, and colonial reinterpretation.
 
 Examples might include: a sacred separation story that began as social fracture; a purity term that originally meant kin-bond or obligation; a pilgrimage route that once served civic or funerary functions; a silence taboo that emerged from periods of persecution or forced schooling. This gives the whole game a focal nerve.
+
+For the **current sacred-site slice**, this remains mostly background material. The player may notice that the site is still or was recently treated as sacred, but the slice should stop short of confirming what present-day people believe about it or how that belief relates to the ancient past.
 
 # Hours of gameplay
 
